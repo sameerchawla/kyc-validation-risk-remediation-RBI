@@ -1,0 +1,697 @@
+customer_id,type,role,identified,verified
+CUST0002,Private company,Controlling shareholder,TRUE,TRUE
+CUST0002,Private company,Control by other means,TRUE,TRUE
+CUST0004,Private company,Controlling shareholder,TRUE,TRUE
+CUST0004,Private company,Control by other means,TRUE,TRUE
+CUST0005,Private company,Controlling shareholder,TRUE,TRUE
+CUST0005,Private company,Control by other means,TRUE,TRUE
+CUST0008,Private company,Controlling shareholder,TRUE,TRUE
+CUST0008,Private company,Control by other means,TRUE,TRUE
+CUST0011,Trust,Settlor,TRUE,TRUE
+CUST0011,Trust,Trustee,TRUE,TRUE
+CUST0011,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0011,Trust,Ultimate controller,TRUE,TRUE
+CUST0016,Private company,Controlling shareholder,TRUE,TRUE
+CUST0016,Private company,Control by other means,TRUE,TRUE
+CUST0020,Trust,Settlor,TRUE,FALSE
+CUST0020,Trust,Trustee,TRUE,TRUE
+CUST0020,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0020,Trust,Ultimate controller,TRUE,TRUE
+CUST0021,Private company,Controlling shareholder,TRUE,TRUE
+CUST0021,Private company,Control by other means,TRUE,TRUE
+CUST0024,Trust,Settlor,TRUE,TRUE
+CUST0024,Trust,Trustee,TRUE,TRUE
+CUST0024,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0024,Trust,Ultimate controller,TRUE,TRUE
+CUST0026,Private company,Controlling shareholder,TRUE,FALSE
+CUST0026,Private company,Control by other means,TRUE,TRUE
+CUST0031,Trust,Settlor,TRUE,TRUE
+CUST0031,Trust,Trustee,TRUE,TRUE
+CUST0031,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0031,Trust,Ultimate controller,TRUE,TRUE
+CUST0032,Private company,Controlling shareholder,TRUE,TRUE
+CUST0032,Private company,Control by other means,TRUE,TRUE
+CUST0034,Private company,Controlling shareholder,FALSE,TRUE
+CUST0034,Private company,Control by other means,TRUE,TRUE
+CUST0037,Private company,Controlling shareholder,TRUE,TRUE
+CUST0037,Private company,Control by other means,TRUE,FALSE
+CUST0050,Private company,Controlling shareholder,TRUE,TRUE
+CUST0050,Private company,Control by other means,TRUE,TRUE
+CUST0053,Private company,Controlling shareholder,TRUE,TRUE
+CUST0053,Private company,Control by other means,TRUE,TRUE
+CUST0058,Private company,Controlling shareholder,TRUE,TRUE
+CUST0058,Private company,Control by other means,TRUE,TRUE
+CUST0059,Private company,Controlling shareholder,TRUE,TRUE
+CUST0059,Private company,Control by other means,TRUE,TRUE
+CUST0065,Private company,Controlling shareholder,TRUE,TRUE
+CUST0065,Private company,Control by other means,TRUE,TRUE
+CUST0067,Private company,Controlling shareholder,TRUE,TRUE
+CUST0067,Private company,Control by other means,TRUE,TRUE
+CUST0068,Private company,Controlling shareholder,TRUE,TRUE
+CUST0068,Private company,Control by other means,TRUE,TRUE
+CUST0069,Private company,Controlling shareholder,TRUE,TRUE
+CUST0069,Private company,Control by other means,TRUE,FALSE
+CUST0071,Private company,Controlling shareholder,TRUE,TRUE
+CUST0071,Private company,Control by other means,TRUE,TRUE
+CUST0073,Private company,Controlling shareholder,TRUE,TRUE
+CUST0073,Private company,Control by other means,TRUE,TRUE
+CUST0084,Private company,Controlling shareholder,TRUE,TRUE
+CUST0084,Private company,Control by other means,TRUE,TRUE
+CUST0087,Trust,Settlor,TRUE,TRUE
+CUST0087,Trust,Trustee,TRUE,TRUE
+CUST0087,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0087,Trust,Ultimate controller,TRUE,TRUE
+CUST0088,Private company,Controlling shareholder,FALSE,TRUE
+CUST0088,Private company,Control by other means,TRUE,TRUE
+CUST0089,Private company,Controlling shareholder,TRUE,TRUE
+CUST0089,Private company,Control by other means,TRUE,TRUE
+CUST0097,Private company,Controlling shareholder,TRUE,TRUE
+CUST0097,Private company,Control by other means,TRUE,TRUE
+CUST0104,Trust,Settlor,TRUE,TRUE
+CUST0104,Trust,Trustee,TRUE,TRUE
+CUST0104,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0104,Trust,Ultimate controller,TRUE,TRUE
+CUST0106,Private company,Controlling shareholder,TRUE,TRUE
+CUST0106,Private company,Control by other means,TRUE,TRUE
+CUST0107,Private company,Controlling shareholder,TRUE,TRUE
+CUST0107,Private company,Control by other means,TRUE,TRUE
+CUST0111,Private company,Controlling shareholder,TRUE,TRUE
+CUST0111,Private company,Control by other means,TRUE,TRUE
+CUST0114,Private company,Controlling shareholder,TRUE,FALSE
+CUST0114,Private company,Control by other means,TRUE,FALSE
+CUST0115,Private company,Controlling shareholder,TRUE,TRUE
+CUST0115,Private company,Control by other means,TRUE,TRUE
+CUST0118,Trust,Settlor,TRUE,TRUE
+CUST0118,Trust,Trustee,FALSE,TRUE
+CUST0118,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0118,Trust,Ultimate controller,TRUE,TRUE
+CUST0126,Trust,Settlor,TRUE,TRUE
+CUST0126,Trust,Trustee,TRUE,TRUE
+CUST0126,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0126,Trust,Ultimate controller,TRUE,TRUE
+CUST0132,Private company,Controlling shareholder,TRUE,TRUE
+CUST0132,Private company,Control by other means,TRUE,TRUE
+CUST0134,Private company,Controlling shareholder,TRUE,TRUE
+CUST0134,Private company,Control by other means,TRUE,TRUE
+CUST0137,Private company,Controlling shareholder,TRUE,TRUE
+CUST0137,Private company,Control by other means,TRUE,TRUE
+CUST0138,Private company,Controlling shareholder,TRUE,FALSE
+CUST0138,Private company,Control by other means,TRUE,TRUE
+CUST0139,Trust,Settlor,TRUE,TRUE
+CUST0139,Trust,Trustee,TRUE,TRUE
+CUST0139,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0139,Trust,Ultimate controller,TRUE,TRUE
+CUST0145,Private company,Controlling shareholder,TRUE,TRUE
+CUST0145,Private company,Control by other means,TRUE,TRUE
+CUST0150,Private company,Controlling shareholder,TRUE,FALSE
+CUST0150,Private company,Control by other means,TRUE,TRUE
+CUST0151,Private company,Controlling shareholder,TRUE,TRUE
+CUST0151,Private company,Control by other means,TRUE,TRUE
+CUST0167,Private company,Controlling shareholder,TRUE,TRUE
+CUST0167,Private company,Control by other means,TRUE,TRUE
+CUST0173,Private company,Controlling shareholder,TRUE,TRUE
+CUST0173,Private company,Control by other means,TRUE,TRUE
+CUST0174,Private company,Controlling shareholder,TRUE,TRUE
+CUST0174,Private company,Control by other means,TRUE,TRUE
+CUST0179,Private company,Controlling shareholder,TRUE,TRUE
+CUST0179,Private company,Control by other means,TRUE,TRUE
+CUST0181,Private company,Controlling shareholder,TRUE,TRUE
+CUST0181,Private company,Control by other means,TRUE,TRUE
+CUST0183,Private company,Controlling shareholder,FALSE,TRUE
+CUST0183,Private company,Control by other means,TRUE,TRUE
+CUST0189,Private company,Controlling shareholder,TRUE,TRUE
+CUST0189,Private company,Control by other means,TRUE,TRUE
+CUST0190,Private company,Controlling shareholder,TRUE,TRUE
+CUST0190,Private company,Control by other means,TRUE,TRUE
+CUST0193,Trust,Settlor,TRUE,TRUE
+CUST0193,Trust,Trustee,TRUE,TRUE
+CUST0193,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0193,Trust,Ultimate controller,TRUE,TRUE
+CUST0195,Private company,Controlling shareholder,TRUE,TRUE
+CUST0195,Private company,Control by other means,TRUE,TRUE
+CUST0202,Trust,Settlor,TRUE,TRUE
+CUST0202,Trust,Trustee,TRUE,TRUE
+CUST0202,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0202,Trust,Ultimate controller,TRUE,TRUE
+CUST0206,Private company,Controlling shareholder,FALSE,TRUE
+CUST0206,Private company,Control by other means,TRUE,TRUE
+CUST0216,Private company,Controlling shareholder,TRUE,FALSE
+CUST0216,Private company,Control by other means,TRUE,TRUE
+CUST0219,Private company,Controlling shareholder,TRUE,FALSE
+CUST0219,Private company,Control by other means,FALSE,TRUE
+CUST0220,Private company,Controlling shareholder,TRUE,TRUE
+CUST0220,Private company,Control by other means,TRUE,TRUE
+CUST0222,Trust,Settlor,TRUE,TRUE
+CUST0222,Trust,Trustee,TRUE,TRUE
+CUST0222,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0222,Trust,Ultimate controller,TRUE,TRUE
+CUST0223,Private company,Controlling shareholder,TRUE,FALSE
+CUST0223,Private company,Control by other means,TRUE,TRUE
+CUST0230,Private company,Controlling shareholder,TRUE,TRUE
+CUST0230,Private company,Control by other means,TRUE,TRUE
+CUST0238,Private company,Controlling shareholder,TRUE,TRUE
+CUST0238,Private company,Control by other means,TRUE,TRUE
+CUST0240,Private company,Controlling shareholder,TRUE,TRUE
+CUST0240,Private company,Control by other means,TRUE,TRUE
+CUST0246,Private company,Controlling shareholder,TRUE,TRUE
+CUST0246,Private company,Control by other means,TRUE,TRUE
+CUST0248,Trust,Settlor,FALSE,TRUE
+CUST0248,Trust,Trustee,TRUE,TRUE
+CUST0248,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0248,Trust,Ultimate controller,TRUE,TRUE
+CUST0249,Trust,Settlor,TRUE,TRUE
+CUST0249,Trust,Trustee,TRUE,TRUE
+CUST0249,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0249,Trust,Ultimate controller,TRUE,TRUE
+CUST0250,Private company,Controlling shareholder,TRUE,TRUE
+CUST0250,Private company,Control by other means,TRUE,TRUE
+CUST0256,Private company,Controlling shareholder,TRUE,TRUE
+CUST0256,Private company,Control by other means,TRUE,TRUE
+CUST0260,Private company,Controlling shareholder,TRUE,TRUE
+CUST0260,Private company,Control by other means,TRUE,TRUE
+CUST0261,Private company,Controlling shareholder,TRUE,TRUE
+CUST0261,Private company,Control by other means,TRUE,TRUE
+CUST0262,Private company,Controlling shareholder,TRUE,TRUE
+CUST0262,Private company,Control by other means,TRUE,TRUE
+CUST0264,Trust,Settlor,TRUE,TRUE
+CUST0264,Trust,Trustee,TRUE,TRUE
+CUST0264,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0264,Trust,Ultimate controller,TRUE,TRUE
+CUST0271,Private company,Controlling shareholder,TRUE,TRUE
+CUST0271,Private company,Control by other means,TRUE,TRUE
+CUST0275,Private company,Controlling shareholder,TRUE,TRUE
+CUST0275,Private company,Control by other means,TRUE,TRUE
+CUST0276,Private company,Controlling shareholder,TRUE,TRUE
+CUST0276,Private company,Control by other means,TRUE,TRUE
+CUST0277,Trust,Settlor,TRUE,TRUE
+CUST0277,Trust,Trustee,TRUE,TRUE
+CUST0277,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0277,Trust,Ultimate controller,TRUE,TRUE
+CUST0281,Private company,Controlling shareholder,TRUE,TRUE
+CUST0281,Private company,Control by other means,TRUE,TRUE
+CUST0294,Private company,Controlling shareholder,TRUE,TRUE
+CUST0294,Private company,Control by other means,TRUE,TRUE
+CUST0295,Private company,Controlling shareholder,TRUE,TRUE
+CUST0295,Private company,Control by other means,TRUE,TRUE
+CUST0296,Private company,Controlling shareholder,TRUE,TRUE
+CUST0296,Private company,Control by other means,TRUE,TRUE
+CUST0297,Trust,Settlor,TRUE,TRUE
+CUST0297,Trust,Trustee,TRUE,TRUE
+CUST0297,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0297,Trust,Ultimate controller,TRUE,TRUE
+CUST0300,Private company,Controlling shareholder,TRUE,TRUE
+CUST0300,Private company,Control by other means,TRUE,TRUE
+CUST0301,Private company,Controlling shareholder,TRUE,TRUE
+CUST0301,Private company,Control by other means,TRUE,TRUE
+CUST0303,Private company,Controlling shareholder,TRUE,TRUE
+CUST0303,Private company,Control by other means,TRUE,TRUE
+CUST0304,Private company,Controlling shareholder,TRUE,TRUE
+CUST0304,Private company,Control by other means,TRUE,TRUE
+CUST0313,Private company,Controlling shareholder,TRUE,TRUE
+CUST0313,Private company,Control by other means,TRUE,TRUE
+CUST0316,Private company,Controlling shareholder,TRUE,TRUE
+CUST0316,Private company,Control by other means,TRUE,TRUE
+CUST0317,Private company,Controlling shareholder,TRUE,TRUE
+CUST0317,Private company,Control by other means,TRUE,TRUE
+CUST0320,Private company,Controlling shareholder,TRUE,TRUE
+CUST0320,Private company,Control by other means,TRUE,TRUE
+CUST0321,Private company,Controlling shareholder,TRUE,TRUE
+CUST0321,Private company,Control by other means,TRUE,FALSE
+CUST0324,Private company,Controlling shareholder,TRUE,TRUE
+CUST0324,Private company,Control by other means,TRUE,TRUE
+CUST0327,Trust,Settlor,TRUE,TRUE
+CUST0327,Trust,Trustee,TRUE,TRUE
+CUST0327,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0327,Trust,Ultimate controller,TRUE,FALSE
+CUST0330,Private company,Controlling shareholder,TRUE,TRUE
+CUST0330,Private company,Control by other means,TRUE,TRUE
+CUST0333,Private company,Controlling shareholder,TRUE,TRUE
+CUST0333,Private company,Control by other means,TRUE,TRUE
+CUST0334,Private company,Controlling shareholder,TRUE,TRUE
+CUST0334,Private company,Control by other means,TRUE,TRUE
+CUST0340,Trust,Settlor,TRUE,TRUE
+CUST0340,Trust,Trustee,TRUE,TRUE
+CUST0340,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0340,Trust,Ultimate controller,TRUE,TRUE
+CUST0347,Trust,Settlor,TRUE,TRUE
+CUST0347,Trust,Trustee,TRUE,TRUE
+CUST0347,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0347,Trust,Ultimate controller,TRUE,TRUE
+CUST0352,Trust,Settlor,TRUE,TRUE
+CUST0352,Trust,Trustee,TRUE,TRUE
+CUST0352,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0352,Trust,Ultimate controller,TRUE,TRUE
+CUST0356,Trust,Settlor,TRUE,TRUE
+CUST0356,Trust,Trustee,TRUE,TRUE
+CUST0356,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0356,Trust,Ultimate controller,TRUE,TRUE
+CUST0360,Private company,Controlling shareholder,TRUE,TRUE
+CUST0360,Private company,Control by other means,TRUE,TRUE
+CUST0363,Private company,Controlling shareholder,TRUE,TRUE
+CUST0363,Private company,Control by other means,TRUE,TRUE
+CUST0366,Private company,Controlling shareholder,TRUE,TRUE
+CUST0366,Private company,Control by other means,TRUE,TRUE
+CUST0373,Private company,Controlling shareholder,TRUE,TRUE
+CUST0373,Private company,Control by other means,TRUE,TRUE
+CUST0376,Trust,Settlor,TRUE,TRUE
+CUST0376,Trust,Trustee,TRUE,TRUE
+CUST0376,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0376,Trust,Ultimate controller,TRUE,TRUE
+CUST0377,Private company,Controlling shareholder,TRUE,TRUE
+CUST0377,Private company,Control by other means,TRUE,TRUE
+CUST0380,Trust,Settlor,TRUE,TRUE
+CUST0380,Trust,Trustee,TRUE,TRUE
+CUST0380,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0380,Trust,Ultimate controller,TRUE,TRUE
+CUST0382,Private company,Controlling shareholder,TRUE,TRUE
+CUST0382,Private company,Control by other means,TRUE,TRUE
+CUST0384,Private company,Controlling shareholder,TRUE,TRUE
+CUST0384,Private company,Control by other means,TRUE,TRUE
+CUST0386,Private company,Controlling shareholder,TRUE,TRUE
+CUST0386,Private company,Control by other means,TRUE,TRUE
+CUST0391,Trust,Settlor,TRUE,TRUE
+CUST0391,Trust,Trustee,TRUE,TRUE
+CUST0391,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0391,Trust,Ultimate controller,TRUE,TRUE
+CUST0393,Private company,Controlling shareholder,TRUE,TRUE
+CUST0393,Private company,Control by other means,TRUE,TRUE
+CUST0394,Private company,Controlling shareholder,TRUE,TRUE
+CUST0394,Private company,Control by other means,TRUE,TRUE
+CUST0400,Trust,Settlor,TRUE,TRUE
+CUST0400,Trust,Trustee,TRUE,TRUE
+CUST0400,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0400,Trust,Ultimate controller,TRUE,TRUE
+CUST0401,Trust,Settlor,TRUE,TRUE
+CUST0401,Trust,Trustee,TRUE,TRUE
+CUST0401,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0401,Trust,Ultimate controller,TRUE,TRUE
+CUST0403,Private company,Controlling shareholder,TRUE,TRUE
+CUST0403,Private company,Control by other means,TRUE,TRUE
+CUST0407,Private company,Controlling shareholder,TRUE,TRUE
+CUST0407,Private company,Control by other means,TRUE,TRUE
+CUST0412,Private company,Controlling shareholder,TRUE,TRUE
+CUST0412,Private company,Control by other means,TRUE,TRUE
+CUST0417,Trust,Settlor,FALSE,TRUE
+CUST0417,Trust,Trustee,TRUE,TRUE
+CUST0417,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0417,Trust,Ultimate controller,TRUE,TRUE
+CUST0425,Private company,Controlling shareholder,TRUE,TRUE
+CUST0425,Private company,Control by other means,TRUE,TRUE
+CUST0430,Private company,Controlling shareholder,TRUE,TRUE
+CUST0430,Private company,Control by other means,TRUE,TRUE
+CUST0431,Trust,Settlor,TRUE,TRUE
+CUST0431,Trust,Trustee,TRUE,TRUE
+CUST0431,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0431,Trust,Ultimate controller,TRUE,TRUE
+CUST0434,Trust,Settlor,TRUE,TRUE
+CUST0434,Trust,Trustee,TRUE,TRUE
+CUST0434,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0434,Trust,Ultimate controller,TRUE,TRUE
+CUST0443,Private company,Controlling shareholder,TRUE,TRUE
+CUST0443,Private company,Control by other means,TRUE,TRUE
+CUST0445,Private company,Controlling shareholder,TRUE,TRUE
+CUST0445,Private company,Control by other means,TRUE,TRUE
+CUST0446,Private company,Controlling shareholder,TRUE,TRUE
+CUST0446,Private company,Control by other means,TRUE,TRUE
+CUST0447,Private company,Controlling shareholder,TRUE,TRUE
+CUST0447,Private company,Control by other means,TRUE,TRUE
+CUST0456,Private company,Controlling shareholder,TRUE,TRUE
+CUST0456,Private company,Control by other means,TRUE,TRUE
+CUST0457,Private company,Controlling shareholder,TRUE,TRUE
+CUST0457,Private company,Control by other means,TRUE,TRUE
+CUST0458,Private company,Controlling shareholder,TRUE,TRUE
+CUST0458,Private company,Control by other means,TRUE,TRUE
+CUST0461,Trust,Settlor,TRUE,TRUE
+CUST0461,Trust,Trustee,TRUE,TRUE
+CUST0461,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0461,Trust,Ultimate controller,TRUE,TRUE
+CUST0470,Private company,Controlling shareholder,TRUE,FALSE
+CUST0470,Private company,Control by other means,TRUE,TRUE
+CUST0472,Private company,Controlling shareholder,TRUE,TRUE
+CUST0472,Private company,Control by other means,TRUE,TRUE
+CUST0474,Private company,Controlling shareholder,TRUE,TRUE
+CUST0474,Private company,Control by other means,TRUE,TRUE
+CUST0480,Private company,Controlling shareholder,TRUE,TRUE
+CUST0480,Private company,Control by other means,TRUE,TRUE
+CUST0482,Private company,Controlling shareholder,TRUE,TRUE
+CUST0482,Private company,Control by other means,TRUE,TRUE
+CUST0485,Private company,Controlling shareholder,TRUE,TRUE
+CUST0485,Private company,Control by other means,TRUE,TRUE
+CUST0490,Private company,Controlling shareholder,TRUE,TRUE
+CUST0490,Private company,Control by other means,TRUE,TRUE
+CUST0491,Trust,Settlor,TRUE,TRUE
+CUST0491,Trust,Trustee,TRUE,TRUE
+CUST0491,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0491,Trust,Ultimate controller,TRUE,FALSE
+CUST0494,Private company,Controlling shareholder,FALSE,TRUE
+CUST0494,Private company,Control by other means,FALSE,FALSE
+CUST0496,Trust,Settlor,TRUE,TRUE
+CUST0496,Trust,Trustee,TRUE,TRUE
+CUST0496,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0496,Trust,Ultimate controller,TRUE,TRUE
+CUST0500,Private company,Controlling shareholder,TRUE,TRUE
+CUST0500,Private company,Control by other means,TRUE,TRUE
+CUST0509,Private company,Controlling shareholder,FALSE,TRUE
+CUST0509,Private company,Control by other means,TRUE,TRUE
+CUST0513,Private company,Controlling shareholder,TRUE,TRUE
+CUST0513,Private company,Control by other means,TRUE,TRUE
+CUST0515,Private company,Controlling shareholder,TRUE,TRUE
+CUST0515,Private company,Control by other means,TRUE,TRUE
+CUST0518,Private company,Controlling shareholder,TRUE,TRUE
+CUST0518,Private company,Control by other means,TRUE,TRUE
+CUST0520,Private company,Controlling shareholder,FALSE,TRUE
+CUST0520,Private company,Control by other means,TRUE,TRUE
+CUST0527,Private company,Controlling shareholder,TRUE,TRUE
+CUST0527,Private company,Control by other means,TRUE,TRUE
+CUST0529,Trust,Settlor,TRUE,TRUE
+CUST0529,Trust,Trustee,TRUE,TRUE
+CUST0529,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0529,Trust,Ultimate controller,TRUE,TRUE
+CUST0531,Private company,Controlling shareholder,TRUE,TRUE
+CUST0531,Private company,Control by other means,TRUE,TRUE
+CUST0534,Private company,Controlling shareholder,TRUE,TRUE
+CUST0534,Private company,Control by other means,TRUE,TRUE
+CUST0536,Private company,Controlling shareholder,TRUE,TRUE
+CUST0536,Private company,Control by other means,TRUE,TRUE
+CUST0538,Private company,Controlling shareholder,TRUE,TRUE
+CUST0538,Private company,Control by other means,TRUE,FALSE
+CUST0541,Private company,Controlling shareholder,TRUE,TRUE
+CUST0541,Private company,Control by other means,TRUE,TRUE
+CUST0543,Private company,Controlling shareholder,TRUE,TRUE
+CUST0543,Private company,Control by other means,TRUE,TRUE
+CUST0545,Private company,Controlling shareholder,TRUE,TRUE
+CUST0545,Private company,Control by other means,TRUE,TRUE
+CUST0546,Trust,Settlor,TRUE,TRUE
+CUST0546,Trust,Trustee,TRUE,TRUE
+CUST0546,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0546,Trust,Ultimate controller,TRUE,TRUE
+CUST0548,Private company,Controlling shareholder,TRUE,TRUE
+CUST0548,Private company,Control by other means,TRUE,TRUE
+CUST0549,Private company,Controlling shareholder,TRUE,TRUE
+CUST0549,Private company,Control by other means,TRUE,TRUE
+CUST0554,Private company,Controlling shareholder,TRUE,TRUE
+CUST0554,Private company,Control by other means,TRUE,TRUE
+CUST0562,Private company,Controlling shareholder,TRUE,TRUE
+CUST0562,Private company,Control by other means,TRUE,TRUE
+CUST0563,Private company,Controlling shareholder,TRUE,TRUE
+CUST0563,Private company,Control by other means,TRUE,TRUE
+CUST0568,Private company,Controlling shareholder,TRUE,TRUE
+CUST0568,Private company,Control by other means,TRUE,TRUE
+CUST0570,Private company,Controlling shareholder,TRUE,TRUE
+CUST0570,Private company,Control by other means,TRUE,TRUE
+CUST0572,Private company,Controlling shareholder,TRUE,TRUE
+CUST0572,Private company,Control by other means,TRUE,TRUE
+CUST0575,Private company,Controlling shareholder,TRUE,TRUE
+CUST0575,Private company,Control by other means,TRUE,TRUE
+CUST0576,Private company,Controlling shareholder,TRUE,TRUE
+CUST0576,Private company,Control by other means,FALSE,TRUE
+CUST0581,Private company,Controlling shareholder,TRUE,TRUE
+CUST0581,Private company,Control by other means,TRUE,TRUE
+CUST0582,Private company,Controlling shareholder,TRUE,TRUE
+CUST0582,Private company,Control by other means,TRUE,TRUE
+CUST0583,Private company,Controlling shareholder,TRUE,TRUE
+CUST0583,Private company,Control by other means,TRUE,TRUE
+CUST0585,Private company,Controlling shareholder,TRUE,TRUE
+CUST0585,Private company,Control by other means,TRUE,TRUE
+CUST0589,Trust,Settlor,TRUE,TRUE
+CUST0589,Trust,Trustee,TRUE,FALSE
+CUST0589,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0589,Trust,Ultimate controller,TRUE,TRUE
+CUST0593,Trust,Settlor,TRUE,TRUE
+CUST0593,Trust,Trustee,TRUE,TRUE
+CUST0593,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0593,Trust,Ultimate controller,FALSE,TRUE
+CUST0596,Private company,Controlling shareholder,TRUE,TRUE
+CUST0596,Private company,Control by other means,TRUE,TRUE
+CUST0599,Private company,Controlling shareholder,FALSE,TRUE
+CUST0599,Private company,Control by other means,TRUE,TRUE
+CUST0606,Private company,Controlling shareholder,TRUE,TRUE
+CUST0606,Private company,Control by other means,TRUE,TRUE
+CUST0608,Private company,Controlling shareholder,FALSE,TRUE
+CUST0608,Private company,Control by other means,TRUE,TRUE
+CUST0614,Trust,Settlor,TRUE,TRUE
+CUST0614,Trust,Trustee,TRUE,TRUE
+CUST0614,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0614,Trust,Ultimate controller,TRUE,TRUE
+CUST0616,Private company,Controlling shareholder,TRUE,TRUE
+CUST0616,Private company,Control by other means,TRUE,TRUE
+CUST0617,Private company,Controlling shareholder,TRUE,TRUE
+CUST0617,Private company,Control by other means,TRUE,TRUE
+CUST0618,Private company,Controlling shareholder,TRUE,TRUE
+CUST0618,Private company,Control by other means,TRUE,TRUE
+CUST0619,Trust,Settlor,TRUE,TRUE
+CUST0619,Trust,Trustee,TRUE,TRUE
+CUST0619,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0619,Trust,Ultimate controller,TRUE,TRUE
+CUST0621,Private company,Controlling shareholder,TRUE,TRUE
+CUST0621,Private company,Control by other means,TRUE,TRUE
+CUST0622,Private company,Controlling shareholder,TRUE,TRUE
+CUST0622,Private company,Control by other means,TRUE,TRUE
+CUST0623,Private company,Controlling shareholder,TRUE,TRUE
+CUST0623,Private company,Control by other means,FALSE,TRUE
+CUST0628,Private company,Controlling shareholder,TRUE,TRUE
+CUST0628,Private company,Control by other means,TRUE,TRUE
+CUST0631,Private company,Controlling shareholder,TRUE,TRUE
+CUST0631,Private company,Control by other means,TRUE,TRUE
+CUST0632,Private company,Controlling shareholder,TRUE,TRUE
+CUST0632,Private company,Control by other means,TRUE,TRUE
+CUST0634,Private company,Controlling shareholder,TRUE,TRUE
+CUST0634,Private company,Control by other means,TRUE,TRUE
+CUST0637,Trust,Settlor,TRUE,TRUE
+CUST0637,Trust,Trustee,TRUE,TRUE
+CUST0637,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0637,Trust,Ultimate controller,TRUE,TRUE
+CUST0638,Private company,Controlling shareholder,TRUE,TRUE
+CUST0638,Private company,Control by other means,TRUE,TRUE
+CUST0639,Private company,Controlling shareholder,TRUE,TRUE
+CUST0639,Private company,Control by other means,TRUE,TRUE
+CUST0642,Private company,Controlling shareholder,TRUE,TRUE
+CUST0642,Private company,Control by other means,TRUE,TRUE
+CUST0643,Private company,Controlling shareholder,TRUE,TRUE
+CUST0643,Private company,Control by other means,TRUE,TRUE
+CUST0647,Private company,Controlling shareholder,TRUE,TRUE
+CUST0647,Private company,Control by other means,TRUE,TRUE
+CUST0651,Private company,Controlling shareholder,TRUE,TRUE
+CUST0651,Private company,Control by other means,TRUE,TRUE
+CUST0652,Private company,Controlling shareholder,TRUE,TRUE
+CUST0652,Private company,Control by other means,TRUE,TRUE
+CUST0655,Private company,Controlling shareholder,TRUE,TRUE
+CUST0655,Private company,Control by other means,TRUE,TRUE
+CUST0656,Private company,Controlling shareholder,TRUE,FALSE
+CUST0656,Private company,Control by other means,TRUE,TRUE
+CUST0657,Private company,Controlling shareholder,TRUE,TRUE
+CUST0657,Private company,Control by other means,TRUE,TRUE
+CUST0661,Private company,Controlling shareholder,TRUE,TRUE
+CUST0661,Private company,Control by other means,TRUE,TRUE
+CUST0662,Private company,Controlling shareholder,TRUE,TRUE
+CUST0662,Private company,Control by other means,TRUE,TRUE
+CUST0664,Private company,Controlling shareholder,TRUE,TRUE
+CUST0664,Private company,Control by other means,TRUE,TRUE
+CUST0667,Private company,Controlling shareholder,TRUE,TRUE
+CUST0667,Private company,Control by other means,TRUE,TRUE
+CUST0677,Private company,Controlling shareholder,TRUE,TRUE
+CUST0677,Private company,Control by other means,TRUE,TRUE
+CUST0681,Private company,Controlling shareholder,TRUE,TRUE
+CUST0681,Private company,Control by other means,TRUE,TRUE
+CUST0682,Private company,Controlling shareholder,TRUE,TRUE
+CUST0682,Private company,Control by other means,TRUE,TRUE
+CUST0683,Private company,Controlling shareholder,TRUE,TRUE
+CUST0683,Private company,Control by other means,TRUE,TRUE
+CUST0684,Private company,Controlling shareholder,TRUE,TRUE
+CUST0684,Private company,Control by other means,TRUE,TRUE
+CUST0685,Trust,Settlor,TRUE,TRUE
+CUST0685,Trust,Trustee,TRUE,TRUE
+CUST0685,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0685,Trust,Ultimate controller,TRUE,TRUE
+CUST0701,Private company,Controlling shareholder,TRUE,TRUE
+CUST0701,Private company,Control by other means,TRUE,TRUE
+CUST0704,Private company,Controlling shareholder,TRUE,TRUE
+CUST0704,Private company,Control by other means,TRUE,TRUE
+CUST0714,Private company,Controlling shareholder,TRUE,TRUE
+CUST0714,Private company,Control by other means,TRUE,TRUE
+CUST0719,Trust,Settlor,TRUE,FALSE
+CUST0719,Trust,Trustee,TRUE,TRUE
+CUST0719,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0719,Trust,Ultimate controller,TRUE,TRUE
+CUST0722,Private company,Controlling shareholder,TRUE,TRUE
+CUST0722,Private company,Control by other means,TRUE,TRUE
+CUST0723,Private company,Controlling shareholder,TRUE,TRUE
+CUST0723,Private company,Control by other means,TRUE,TRUE
+CUST0724,Private company,Controlling shareholder,TRUE,TRUE
+CUST0724,Private company,Control by other means,TRUE,TRUE
+CUST0726,Private company,Controlling shareholder,TRUE,TRUE
+CUST0726,Private company,Control by other means,TRUE,TRUE
+CUST0727,Private company,Controlling shareholder,TRUE,TRUE
+CUST0727,Private company,Control by other means,TRUE,TRUE
+CUST0729,Private company,Controlling shareholder,TRUE,TRUE
+CUST0729,Private company,Control by other means,TRUE,TRUE
+CUST0732,Private company,Controlling shareholder,TRUE,TRUE
+CUST0732,Private company,Control by other means,TRUE,TRUE
+CUST0734,Private company,Controlling shareholder,TRUE,TRUE
+CUST0734,Private company,Control by other means,TRUE,TRUE
+CUST0737,Private company,Controlling shareholder,TRUE,TRUE
+CUST0737,Private company,Control by other means,TRUE,TRUE
+CUST0738,Trust,Settlor,TRUE,TRUE
+CUST0738,Trust,Trustee,TRUE,TRUE
+CUST0738,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0738,Trust,Ultimate controller,TRUE,TRUE
+CUST0741,Trust,Settlor,TRUE,TRUE
+CUST0741,Trust,Trustee,TRUE,TRUE
+CUST0741,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0741,Trust,Ultimate controller,TRUE,TRUE
+CUST0747,Private company,Controlling shareholder,TRUE,TRUE
+CUST0747,Private company,Control by other means,TRUE,TRUE
+CUST0750,Private company,Controlling shareholder,TRUE,TRUE
+CUST0750,Private company,Control by other means,FALSE,TRUE
+CUST0758,Private company,Controlling shareholder,TRUE,TRUE
+CUST0758,Private company,Control by other means,TRUE,TRUE
+CUST0771,Private company,Controlling shareholder,TRUE,TRUE
+CUST0771,Private company,Control by other means,TRUE,TRUE
+CUST0772,Private company,Controlling shareholder,TRUE,TRUE
+CUST0772,Private company,Control by other means,TRUE,TRUE
+CUST0774,Private company,Controlling shareholder,TRUE,TRUE
+CUST0774,Private company,Control by other means,TRUE,TRUE
+CUST0780,Private company,Controlling shareholder,TRUE,TRUE
+CUST0780,Private company,Control by other means,TRUE,TRUE
+CUST0782,Private company,Controlling shareholder,TRUE,TRUE
+CUST0782,Private company,Control by other means,TRUE,TRUE
+CUST0785,Private company,Controlling shareholder,TRUE,TRUE
+CUST0785,Private company,Control by other means,TRUE,TRUE
+CUST0790,Private company,Controlling shareholder,TRUE,TRUE
+CUST0790,Private company,Control by other means,TRUE,TRUE
+CUST0791,Private company,Controlling shareholder,TRUE,TRUE
+CUST0791,Private company,Control by other means,TRUE,TRUE
+CUST0795,Private company,Controlling shareholder,TRUE,TRUE
+CUST0795,Private company,Control by other means,TRUE,FALSE
+CUST0806,Trust,Settlor,TRUE,FALSE
+CUST0806,Trust,Trustee,TRUE,TRUE
+CUST0806,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0806,Trust,Ultimate controller,TRUE,TRUE
+CUST0809,Private company,Controlling shareholder,TRUE,TRUE
+CUST0809,Private company,Control by other means,TRUE,TRUE
+CUST0814,Private company,Controlling shareholder,TRUE,TRUE
+CUST0814,Private company,Control by other means,TRUE,TRUE
+CUST0815,Private company,Controlling shareholder,TRUE,FALSE
+CUST0815,Private company,Control by other means,TRUE,TRUE
+CUST0824,Trust,Settlor,TRUE,TRUE
+CUST0824,Trust,Trustee,TRUE,TRUE
+CUST0824,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0824,Trust,Ultimate controller,TRUE,TRUE
+CUST0825,Private company,Controlling shareholder,TRUE,TRUE
+CUST0825,Private company,Control by other means,TRUE,TRUE
+CUST0830,Private company,Controlling shareholder,TRUE,TRUE
+CUST0830,Private company,Control by other means,TRUE,TRUE
+CUST0832,Private company,Controlling shareholder,TRUE,TRUE
+CUST0832,Private company,Control by other means,TRUE,TRUE
+CUST0834,Private company,Controlling shareholder,TRUE,TRUE
+CUST0834,Private company,Control by other means,TRUE,TRUE
+CUST0837,Private company,Controlling shareholder,TRUE,TRUE
+CUST0837,Private company,Control by other means,TRUE,TRUE
+CUST0841,Trust,Settlor,TRUE,TRUE
+CUST0841,Trust,Trustee,TRUE,FALSE
+CUST0841,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0841,Trust,Ultimate controller,TRUE,TRUE
+CUST0842,Private company,Controlling shareholder,TRUE,TRUE
+CUST0842,Private company,Control by other means,TRUE,TRUE
+CUST0847,Private company,Controlling shareholder,TRUE,FALSE
+CUST0847,Private company,Control by other means,TRUE,TRUE
+CUST0852,Private company,Controlling shareholder,TRUE,TRUE
+CUST0852,Private company,Control by other means,TRUE,TRUE
+CUST0853,Trust,Settlor,TRUE,TRUE
+CUST0853,Trust,Trustee,TRUE,TRUE
+CUST0853,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0853,Trust,Ultimate controller,TRUE,TRUE
+CUST0854,Private company,Controlling shareholder,FALSE,TRUE
+CUST0854,Private company,Control by other means,TRUE,TRUE
+CUST0857,Private company,Controlling shareholder,TRUE,TRUE
+CUST0857,Private company,Control by other means,FALSE,TRUE
+CUST0860,Private company,Controlling shareholder,TRUE,TRUE
+CUST0860,Private company,Control by other means,TRUE,TRUE
+CUST0873,Private company,Controlling shareholder,TRUE,TRUE
+CUST0873,Private company,Control by other means,TRUE,TRUE
+CUST0875,Private company,Controlling shareholder,TRUE,TRUE
+CUST0875,Private company,Control by other means,TRUE,TRUE
+CUST0879,Private company,Controlling shareholder,TRUE,TRUE
+CUST0879,Private company,Control by other means,TRUE,TRUE
+CUST0882,Private company,Controlling shareholder,TRUE,TRUE
+CUST0882,Private company,Control by other means,TRUE,TRUE
+CUST0885,Private company,Controlling shareholder,FALSE,TRUE
+CUST0885,Private company,Control by other means,TRUE,TRUE
+CUST0886,Private company,Controlling shareholder,TRUE,TRUE
+CUST0886,Private company,Control by other means,TRUE,TRUE
+CUST0892,Private company,Controlling shareholder,TRUE,TRUE
+CUST0892,Private company,Control by other means,TRUE,TRUE
+CUST0895,Private company,Controlling shareholder,TRUE,TRUE
+CUST0895,Private company,Control by other means,TRUE,TRUE
+CUST0896,Private company,Controlling shareholder,TRUE,TRUE
+CUST0896,Private company,Control by other means,TRUE,TRUE
+CUST0900,Private company,Controlling shareholder,TRUE,TRUE
+CUST0900,Private company,Control by other means,TRUE,TRUE
+CUST0901,Private company,Controlling shareholder,TRUE,FALSE
+CUST0901,Private company,Control by other means,TRUE,TRUE
+CUST0903,Private company,Controlling shareholder,TRUE,FALSE
+CUST0903,Private company,Control by other means,TRUE,TRUE
+CUST0907,Private company,Controlling shareholder,TRUE,TRUE
+CUST0907,Private company,Control by other means,TRUE,TRUE
+CUST0908,Private company,Controlling shareholder,TRUE,TRUE
+CUST0908,Private company,Control by other means,TRUE,TRUE
+CUST0909,Private company,Controlling shareholder,TRUE,TRUE
+CUST0909,Private company,Control by other means,TRUE,TRUE
+CUST0913,Private company,Controlling shareholder,TRUE,TRUE
+CUST0913,Private company,Control by other means,TRUE,TRUE
+CUST0916,Trust,Settlor,TRUE,TRUE
+CUST0916,Trust,Trustee,TRUE,TRUE
+CUST0916,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0916,Trust,Ultimate controller,TRUE,TRUE
+CUST0921,Private company,Controlling shareholder,TRUE,TRUE
+CUST0921,Private company,Control by other means,TRUE,TRUE
+CUST0924,Private company,Controlling shareholder,TRUE,TRUE
+CUST0924,Private company,Control by other means,TRUE,TRUE
+CUST0930,Private company,Controlling shareholder,TRUE,TRUE
+CUST0930,Private company,Control by other means,TRUE,TRUE
+CUST0931,Private company,Controlling shareholder,TRUE,TRUE
+CUST0931,Private company,Control by other means,TRUE,TRUE
+CUST0933,Private company,Controlling shareholder,TRUE,TRUE
+CUST0933,Private company,Control by other means,TRUE,TRUE
+CUST0935,Trust,Settlor,TRUE,TRUE
+CUST0935,Trust,Trustee,TRUE,TRUE
+CUST0935,Trust,Beneficiary >=10%,FALSE,TRUE
+CUST0935,Trust,Ultimate controller,FALSE,TRUE
+CUST0938,Private company,Controlling shareholder,TRUE,TRUE
+CUST0938,Private company,Control by other means,TRUE,TRUE
+CUST0939,Private company,Controlling shareholder,TRUE,TRUE
+CUST0939,Private company,Control by other means,TRUE,TRUE
+CUST0941,Trust,Settlor,TRUE,TRUE
+CUST0941,Trust,Trustee,TRUE,TRUE
+CUST0941,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0941,Trust,Ultimate controller,TRUE,TRUE
+CUST0953,Trust,Settlor,TRUE,TRUE
+CUST0953,Trust,Trustee,TRUE,TRUE
+CUST0953,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0953,Trust,Ultimate controller,TRUE,TRUE
+CUST0956,Trust,Settlor,TRUE,TRUE
+CUST0956,Trust,Trustee,TRUE,TRUE
+CUST0956,Trust,Beneficiary >=10%,TRUE,TRUE
+CUST0956,Trust,Ultimate controller,TRUE,TRUE
+CUST0965,Private company,Controlling shareholder,FALSE,TRUE
+CUST0965,Private company,Control by other means,TRUE,TRUE
+CUST0969,Private company,Controlling shareholder,TRUE,TRUE
+CUST0969,Private company,Control by other means,TRUE,TRUE
+CUST0971,Private company,Controlling shareholder,TRUE,TRUE
+CUST0971,Private company,Control by other means,TRUE,TRUE
+CUST0973,Private company,Controlling shareholder,TRUE,FALSE
+CUST0973,Private company,Control by other means,TRUE,TRUE
+CUST0977,Private company,Controlling shareholder,TRUE,TRUE
+CUST0977,Private company,Control by other means,TRUE,TRUE
+CUST0982,Private company,Controlling shareholder,TRUE,TRUE
+CUST0982,Private company,Control by other means,TRUE,TRUE
+CUST0983,Private company,Controlling shareholder,TRUE,TRUE
+CUST0983,Private company,Control by other means,TRUE,TRUE
+CUST0985,Private company,Controlling shareholder,TRUE,TRUE
+CUST0985,Private company,Control by other means,TRUE,TRUE
+CUST0986,Private company,Controlling shareholder,TRUE,TRUE
+CUST0986,Private company,Control by other means,TRUE,TRUE
+CUST0996,Private company,Controlling shareholder,TRUE,TRUE
+CUST0996,Private company,Control by other means,TRUE,TRUE
+CUST0999,Private company,Controlling shareholder,TRUE,TRUE
+CUST0999,Private company,Control by other means,TRUE,TRUE
