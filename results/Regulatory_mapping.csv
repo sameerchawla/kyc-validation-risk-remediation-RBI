@@ -1,0 +1,11 @@
+control,check,reference,interpretation,severity,source
+K01,Identity evidence,Chapter V; VI-A,Simplified verification proxy,High,https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13141
+K02,Address evidence,Chapter VI-A / VI-C,Simplified address evidence proxy,Medium,https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13141
+K03,Purpose of relationship,Paragraph 5 CDD definition,Where applicable; assumed applicable here,Medium,https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13141
+K04,Duplicate identity reference,Internal data quality control,Investigate; not automatic rejection,High,https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13141
+K05,Document completeness,Chapter VI-A / VI-C,Type-specific simplified evidence list,Medium,https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13141
+K06,BO identification and verification,Paragraphs 5 and 38,Illustrative BO roles; not complete ownership analysis,High,https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13141
+K07,Potential screening match,Chapter on sanctions obligations; internal review,Potential match requires human review; not confirmed match,High,https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13141
+K08,PEP enhanced review,Paragraph 45,Source of funds and senior approval evidence,High,https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13141
+K09,Periodic KYC updation,Paragraph 42(1)-(2),2/8/10 years; low-risk individual grace tracked separately,Medium,https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13141
+K10,Risk categorisation review,Paragraph 41(1),"Six-month review, distinct from periodic KYC",Medium,https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13141

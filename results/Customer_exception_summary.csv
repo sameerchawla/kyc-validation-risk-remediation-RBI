@@ -1,0 +1,6 @@
+metric,count
+Unique customers with any exception,650
+Unique customers with unresolved exceptions,496
+Unique customers with overdue exceptions,367
+Customers without identified exceptions,350
+Open exceptions within deadline,194

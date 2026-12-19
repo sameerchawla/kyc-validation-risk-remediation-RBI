@@ -1,0 +1,936 @@
+customer_id,control,check,severity,risk,update_deadline,issue_id,opened,sla_days,due,closure,age_days,status,age_bucket,escalate,regulatory_update_past_deadline,owner,closure_evidence
+CUST0002,K07,Potential screening match,High,High,2023-08-14,GAP00001,2026-12-08,10,2026-12-18,,10,Open,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0002,K09,Periodic KYC updation,Medium,High,2023-08-14,GAP00002,2026-10-20,30,2026-11-19,,59,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0006,K09,Periodic KYC updation,Medium,Low,2027-10-21,GAP00003,2026-09-07,30,2026-10-07,,102,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0006,K10,Risk categorisation review,Medium,Low,2027-10-21,GAP00004,2026-09-15,30,2026-10-15,2026-10-15,30,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0007,K05,Document completeness,Medium,Low,2033-01-01,GAP00005,2026-11-18,30,2026-12-18,,30,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0007,K10,Risk categorisation review,Medium,Low,2033-01-01,GAP00006,2026-11-09,30,2026-12-09,,39,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0008,K05,Document completeness,Medium,Medium,2024-01-25,GAP00007,2026-10-07,30,2026-11-06,,72,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0008,K09,Periodic KYC updation,Medium,Medium,2024-01-25,GAP00008,2026-10-31,30,2026-11-30,2026-11-24,24,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0008,K10,Risk categorisation review,Medium,Medium,2024-01-25,GAP00009,2026-10-28,30,2026-11-27,,51,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0009,K09,Periodic KYC updation,Medium,High,2017-06-22,GAP00010,2026-11-25,30,2026-12-25,2026-12-15,20,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0009,K10,Risk categorisation review,Medium,High,2017-06-22,GAP00011,2026-11-22,30,2026-12-22,,26,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0011,K03,Purpose of relationship,Medium,Low,2032-12-25,GAP00012,2026-09-27,30,2026-10-27,2026-10-14,17,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0012,K09,Periodic KYC updation,Medium,High,2026-08-03,GAP00013,2026-12-07,30,2027-01-06,,11,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0014,K05,Document completeness,Medium,Low,2034-02-26,GAP00014,2026-12-01,30,2026-12-31,,17,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0014,K10,Risk categorisation review,Medium,Low,2034-02-26,GAP00015,2026-11-11,30,2026-12-11,,37,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0015,K02,Address evidence,Medium,Low,2033-12-15,GAP00016,2026-11-15,30,2026-12-15,,33,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0015,K10,Risk categorisation review,Medium,Low,2033-12-15,GAP00017,2026-12-12,30,2027-01-11,,6,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0016,K09,Periodic KYC updation,Medium,Medium,2026-03-17,GAP00018,2026-10-10,30,2026-11-09,2026-11-05,26,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0018,K10,Risk categorisation review,Medium,Low,2036-12-16,GAP00019,2026-10-20,30,2026-11-19,2026-11-17,28,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0020,K06,BO identification and verification,High,High,2026-05-04,GAP00020,2026-10-16,10,2026-10-26,,63,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0020,K09,Periodic KYC updation,Medium,High,2026-05-04,GAP00021,2026-10-11,30,2026-11-10,2026-11-25,45,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0021,K02,Address evidence,Medium,Medium,2023-09-25,GAP00022,2026-11-19,30,2026-12-19,2026-12-06,17,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0021,K09,Periodic KYC updation,Medium,Medium,2023-09-25,GAP00023,2026-12-05,30,2027-01-04,,13,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0022,K10,Risk categorisation review,Medium,Low,2030-11-12,GAP00024,2026-08-28,30,2026-09-27,,112,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0023,K02,Address evidence,Medium,Low,2037-04-05,GAP00025,2026-09-10,30,2026-10-10,2026-09-23,13,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0026,K06,BO identification and verification,High,High,2024-06-02,GAP00026,2026-09-03,10,2026-09-13,,106,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0026,K09,Periodic KYC updation,Medium,High,2024-06-02,GAP00027,2026-10-01,30,2026-10-31,,78,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0029,K10,Risk categorisation review,Medium,Low,2028-08-01,GAP00028,2026-12-15,30,2027-01-14,,3,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0030,K10,Risk categorisation review,Medium,Low,2037-02-14,GAP00029,2026-09-27,30,2026-10-27,2026-10-16,19,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0034,K06,BO identification and verification,High,Low,2029-06-11,GAP00030,2026-09-28,10,2026-10-08,2026-11-10,43,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0034,K10,Risk categorisation review,Medium,Low,2029-06-11,GAP00031,2026-09-30,30,2026-10-30,2026-11-08,39,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0035,K09,Periodic KYC updation,Medium,Medium,2025-09-04,GAP00032,2026-11-24,30,2026-12-24,2026-12-07,13,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0035,K10,Risk categorisation review,Medium,Medium,2025-09-04,GAP00033,2026-09-10,30,2026-10-10,,99,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0037,K06,BO identification and verification,High,Low,2028-03-28,GAP00034,2026-11-29,10,2026-12-09,,19,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0038,K02,Address evidence,Medium,Low,2034-02-14,GAP00035,2026-10-03,30,2026-11-02,2026-10-19,16,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0039,K02,Address evidence,Medium,Low,2036-03-11,GAP00036,2026-10-12,30,2026-11-11,,67,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0040,K09,Periodic KYC updation,Medium,Medium,2024-11-23,GAP00037,2026-10-09,30,2026-11-08,,70,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0040,K10,Risk categorisation review,Medium,Medium,2024-11-23,GAP00038,2026-09-09,30,2026-10-09,,100,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0041,K05,Document completeness,Medium,Low,2027-08-13,GAP00039,2026-11-14,30,2026-12-14,,34,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0041,K09,Periodic KYC updation,Medium,Low,2027-08-13,GAP00040,2026-10-31,30,2026-11-30,2026-11-19,19,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0043,K10,Risk categorisation review,Medium,Low,2033-05-24,GAP00041,2026-12-09,30,2027-01-08,,9,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0044,K10,Risk categorisation review,Medium,Low,2032-08-31,GAP00042,2026-09-25,30,2026-10-25,2026-10-15,20,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0045,K09,Periodic KYC updation,Medium,High,2025-04-17,GAP00043,2026-11-21,30,2026-12-21,,27,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0045,K10,Risk categorisation review,Medium,High,2025-04-17,GAP00044,2026-09-14,30,2026-10-14,2026-09-28,14,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0046,K10,Risk categorisation review,Medium,Low,2034-05-12,GAP00045,2026-09-23,30,2026-10-23,,86,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0050,K01,Identity evidence,High,Low,2036-04-11,GAP00046,2026-10-26,10,2026-11-05,2026-11-13,18,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0050,K10,Risk categorisation review,Medium,Low,2036-04-11,GAP00047,2026-12-01,30,2026-12-31,,17,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0053,K02,Address evidence,Medium,Low,2028-02-09,GAP00048,2026-09-13,30,2026-10-13,,96,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0053,K10,Risk categorisation review,Medium,Low,2028-02-09,GAP00049,2026-08-23,30,2026-09-22,2026-09-04,12,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0054,K07,Potential screening match,High,High,2018-09-29,GAP00050,2026-12-02,10,2026-12-12,,16,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0054,K09,Periodic KYC updation,Medium,High,2018-09-29,GAP00051,2026-08-20,30,2026-09-19,,120,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0054,K10,Risk categorisation review,Medium,High,2018-09-29,GAP00052,2026-09-03,30,2026-10-03,,106,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0057,K08,PEP enhanced review,High,High,2023-11-05,GAP00053,2026-09-06,10,2026-09-16,2026-09-28,22,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0057,K09,Periodic KYC updation,Medium,High,2023-11-05,GAP00054,2026-10-06,30,2026-11-05,,73,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0058,K10,Risk categorisation review,Medium,Low,2027-11-12,GAP00055,2026-12-11,30,2027-01-10,,7,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0059,K10,Risk categorisation review,Medium,Low,2032-08-01,GAP00056,2026-10-30,30,2026-11-29,2026-11-03,4,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0060,K03,Purpose of relationship,Medium,High,2025-12-20,GAP00057,2026-10-15,30,2026-11-14,,64,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0060,K05,Document completeness,Medium,High,2025-12-20,GAP00058,2026-09-19,30,2026-10-19,,90,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0060,K09,Periodic KYC updation,Medium,High,2025-12-20,GAP00059,2026-10-29,30,2026-11-28,,50,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0061,K10,Risk categorisation review,Medium,Low,2031-06-28,GAP00060,2026-11-28,30,2026-12-28,,20,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0062,K09,Periodic KYC updation,Medium,High,2024-05-29,GAP00061,2026-09-10,30,2026-10-10,2026-10-17,37,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0067,K09,Periodic KYC updation,Medium,Low,2026-10-01,GAP00062,2026-12-13,30,2027-01-12,,5,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0067,K10,Risk categorisation review,Medium,Low,2026-10-01,GAP00063,2026-12-13,30,2027-01-12,,5,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0069,K01,Identity evidence,High,Low,2035-05-29,GAP00064,2026-11-04,10,2026-11-14,,44,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0069,K06,BO identification and verification,High,Low,2035-05-29,GAP00065,2026-09-09,10,2026-09-19,,100,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0070,K10,Risk categorisation review,Medium,Low,2033-01-27,GAP00066,2026-12-05,30,2027-01-04,,13,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0071,K10,Risk categorisation review,Medium,Low,2027-11-14,GAP00067,2026-11-30,30,2026-12-30,,18,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0073,K09,Periodic KYC updation,Medium,Low,2026-02-09,GAP00068,2026-09-08,30,2026-10-08,,101,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0073,K10,Risk categorisation review,Medium,Low,2026-02-09,GAP00069,2026-10-07,30,2026-11-06,2026-10-11,4,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0074,K09,Periodic KYC updation,Medium,Low,2027-06-30,GAP00070,2026-09-06,30,2026-10-06,,103,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0075,K05,Document completeness,Medium,Low,2028-11-21,GAP00071,2026-11-24,30,2026-12-24,2026-12-15,21,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0076,K09,Periodic KYC updation,Medium,High,2023-09-11,GAP00072,2026-10-06,30,2026-11-05,,73,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0077,K05,Document completeness,Medium,Medium,2033-12-31,GAP00073,2026-10-21,30,2026-11-20,,58,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0078,K09,Periodic KYC updation,Medium,Low,2026-09-04,GAP00074,2026-11-20,30,2026-12-20,,28,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0079,K02,Address evidence,Medium,Low,2034-09-24,GAP00075,2026-12-11,30,2027-01-10,,7,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0080,K09,Periodic KYC updation,Medium,Low,2027-06-21,GAP00076,2026-11-29,30,2026-12-29,2026-12-13,14,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0080,K10,Risk categorisation review,Medium,Low,2027-06-21,GAP00077,2026-10-22,30,2026-11-21,2026-11-05,14,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0082,K09,Periodic KYC updation,Medium,High,2025-05-24,GAP00078,2026-11-23,30,2026-12-23,2026-12-13,20,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0083,K10,Risk categorisation review,Medium,Low,2037-01-31,GAP00079,2026-10-28,30,2026-11-27,,51,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0085,K10,Risk categorisation review,Medium,Low,2036-03-03,GAP00080,2026-12-15,30,2027-01-14,,3,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0086,K10,Risk categorisation review,Medium,Low,2033-09-09,GAP00081,2026-11-04,30,2026-12-04,,44,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0087,K05,Document completeness,Medium,Medium,2033-04-22,GAP00082,2026-09-03,30,2026-10-03,,106,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0087,K10,Risk categorisation review,Medium,Medium,2033-04-22,GAP00083,2026-11-05,30,2026-12-05,,43,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0088,K02,Address evidence,Medium,Low,2034-07-29,GAP00084,2026-10-24,30,2026-11-23,,55,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0088,K06,BO identification and verification,High,Low,2034-07-29,GAP00085,2026-08-25,10,2026-09-04,2026-09-04,10,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0088,K10,Risk categorisation review,Medium,Low,2034-07-29,GAP00086,2026-11-27,30,2026-12-27,,21,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0089,K09,Periodic KYC updation,Medium,Low,2026-10-01,GAP00087,2026-10-27,30,2026-11-26,2026-11-09,13,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0090,K05,Document completeness,Medium,Low,2028-07-11,GAP00088,2026-10-30,30,2026-11-29,,49,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0090,K10,Risk categorisation review,Medium,Low,2028-07-11,GAP00089,2026-10-06,30,2026-11-05,,73,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0091,K10,Risk categorisation review,Medium,Low,2030-02-13,GAP00090,2026-10-14,30,2026-11-13,,65,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0094,K10,Risk categorisation review,Medium,Low,2037-08-14,GAP00091,2026-10-30,30,2026-11-29,,49,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0096,K10,Risk categorisation review,Medium,Low,2031-06-07,GAP00092,2026-11-29,30,2026-12-29,2026-12-18,19,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0097,K01,Identity evidence,High,Low,2026-08-17,GAP00093,2026-12-09,10,2026-12-19,,9,Open,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0097,K02,Address evidence,Medium,Low,2026-08-17,GAP00094,2026-09-21,30,2026-10-21,,88,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0097,K09,Periodic KYC updation,Medium,Low,2026-08-17,GAP00095,2026-08-31,30,2026-09-30,2026-09-05,5,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0098,K10,Risk categorisation review,Medium,Low,2029-02-13,GAP00096,2026-11-22,30,2026-12-22,,26,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0099,K09,Periodic KYC updation,Medium,Low,2027-10-22,GAP00097,2026-11-06,30,2026-12-06,,42,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0099,K10,Risk categorisation review,Medium,Low,2027-10-22,GAP00098,2026-12-14,30,2027-01-13,,4,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0100,K10,Risk categorisation review,Medium,Low,2031-01-14,GAP00099,2026-08-26,30,2026-09-25,2026-10-03,38,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0102,K03,Purpose of relationship,Medium,Low,2028-12-20,GAP00100,2026-09-11,30,2026-10-11,,98,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0102,K10,Risk categorisation review,Medium,Low,2028-12-20,GAP00101,2026-09-08,30,2026-10-08,2026-09-21,13,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0104,K02,Address evidence,Medium,High,2023-02-11,GAP00102,2026-11-07,30,2026-12-07,2026-11-14,7,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0104,K08,PEP enhanced review,High,High,2023-02-11,GAP00103,2026-09-16,10,2026-09-26,2026-09-22,6,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0104,K09,Periodic KYC updation,Medium,High,2023-02-11,GAP00104,2026-12-14,30,2027-01-13,,4,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0110,K09,Periodic KYC updation,Medium,Low,2027-08-21,GAP00105,2026-09-01,30,2026-10-01,2026-09-16,15,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0111,K10,Risk categorisation review,Medium,Low,2027-10-25,GAP00106,2026-11-05,30,2026-12-05,,43,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0114,K06,BO identification and verification,High,Low,2036-04-19,GAP00107,2026-11-28,10,2026-12-08,,20,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0114,K10,Risk categorisation review,Medium,Low,2036-04-19,GAP00108,2026-09-05,30,2026-10-05,,104,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0115,K09,Periodic KYC updation,Medium,High,2019-08-22,GAP00109,2026-09-10,30,2026-10-10,,99,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0116,K03,Purpose of relationship,Medium,Low,2037-06-28,GAP00110,2026-09-23,30,2026-10-23,,86,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0117,K09,Periodic KYC updation,Medium,Low,2027-08-17,GAP00111,2026-09-29,30,2026-10-29,,80,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0117,K10,Risk categorisation review,Medium,Low,2027-08-17,GAP00112,2026-12-16,30,2027-01-15,,2,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0118,K06,BO identification and verification,High,Low,2031-10-14,GAP00113,2026-11-29,10,2026-12-09,2026-12-01,2,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0120,K05,Document completeness,Medium,Low,2036-04-21,GAP00114,2026-10-05,30,2026-11-04,2026-11-02,28,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0120,K10,Risk categorisation review,Medium,Low,2036-04-21,GAP00115,2026-12-12,30,2027-01-11,,6,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0122,K10,Risk categorisation review,Medium,Low,2032-07-26,GAP00116,2026-10-29,30,2026-11-28,2026-11-28,30,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0126,K04,Duplicate identity reference,High,Medium,2030-04-05,GAP00117,2026-11-27,10,2026-12-07,,21,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0126,K05,Document completeness,Medium,Medium,2030-04-05,GAP00118,2026-10-18,30,2026-11-17,2026-11-18,31,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0126,K10,Risk categorisation review,Medium,Medium,2030-04-05,GAP00119,2026-08-22,30,2026-09-21,2026-08-24,2,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0129,K09,Periodic KYC updation,Medium,High,2019-02-16,GAP00120,2026-11-28,30,2026-12-28,2026-12-13,15,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0131,K10,Risk categorisation review,Medium,Low,2028-12-21,GAP00121,2026-08-30,30,2026-09-29,2026-10-14,45,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0132,K09,Periodic KYC updation,Medium,Low,2026-02-16,GAP00122,2026-09-18,30,2026-10-18,,91,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0133,K10,Risk categorisation review,Medium,Medium,2032-09-29,GAP00123,2026-09-22,30,2026-10-22,2026-11-01,40,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0134,K05,Document completeness,Medium,Low,2031-08-18,GAP00124,2026-10-26,30,2026-11-25,,53,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0137,K10,Risk categorisation review,Medium,Low,2033-06-17,GAP00125,2026-11-26,30,2026-12-26,,22,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0138,K06,BO identification and verification,High,High,2023-07-16,GAP00126,2026-12-11,10,2026-12-21,,7,Open,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0138,K07,Potential screening match,High,High,2023-07-16,GAP00127,2026-11-24,10,2026-12-04,,24,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0138,K09,Periodic KYC updation,Medium,High,2023-07-16,GAP00128,2026-12-13,30,2027-01-12,,5,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0138,K10,Risk categorisation review,Medium,High,2023-07-16,GAP00129,2026-10-19,30,2026-11-18,,60,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0139,K02,Address evidence,Medium,Low,2036-07-15,GAP00130,2026-08-29,30,2026-09-28,2026-10-07,39,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0139,K10,Risk categorisation review,Medium,Low,2036-07-15,GAP00131,2026-12-13,30,2027-01-12,,5,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0141,K10,Risk categorisation review,Medium,Low,2036-09-05,GAP00132,2026-08-22,30,2026-09-21,,118,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0144,K10,Risk categorisation review,Medium,Low,2034-05-12,GAP00133,2026-09-15,30,2026-10-15,2026-10-11,26,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0145,K09,Periodic KYC updation,Medium,Low,2026-03-20,GAP00134,2026-09-25,30,2026-10-25,,84,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0145,K10,Risk categorisation review,Medium,Low,2026-03-20,GAP00135,2026-09-13,30,2026-10-13,,96,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0146,K10,Risk categorisation review,Medium,Low,2037-04-10,GAP00136,2026-10-11,30,2026-11-10,,68,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0149,K10,Risk categorisation review,Medium,Low,2028-12-25,GAP00137,2026-10-01,30,2026-10-31,,78,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0150,K05,Document completeness,Medium,Low,2032-08-04,GAP00138,2026-12-05,30,2027-01-04,2026-12-17,12,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0150,K06,BO identification and verification,High,Low,2032-08-04,GAP00139,2026-11-24,10,2026-12-04,2026-11-29,5,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0151,K05,Document completeness,Medium,Medium,2034-11-12,GAP00140,2026-09-30,30,2026-10-30,,79,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0152,K02,Address evidence,Medium,Low,2030-08-10,GAP00141,2026-10-16,30,2026-11-15,2026-10-28,12,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0152,K10,Risk categorisation review,Medium,Low,2030-08-10,GAP00142,2026-10-29,30,2026-11-28,,50,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0155,K09,Periodic KYC updation,Medium,Low,2027-07-19,GAP00143,2026-11-20,30,2026-12-20,,28,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0155,K10,Risk categorisation review,Medium,Low,2027-07-19,GAP00144,2026-12-17,30,2027-01-16,,1,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0158,K05,Document completeness,Medium,Low,2030-04-07,GAP00145,2026-12-09,30,2027-01-08,,9,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0161,K02,Address evidence,Medium,Medium,2026-01-08,GAP00146,2026-10-19,30,2026-11-18,,60,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0161,K05,Document completeness,Medium,Medium,2026-01-08,GAP00147,2026-11-28,30,2026-12-28,,20,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0161,K09,Periodic KYC updation,Medium,Medium,2026-01-08,GAP00148,2026-10-26,30,2026-11-25,,53,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0161,K10,Risk categorisation review,Medium,Medium,2026-01-08,GAP00149,2026-09-06,30,2026-10-06,,103,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0162,K10,Risk categorisation review,Medium,Medium,2027-02-02,GAP00150,2026-10-26,30,2026-11-25,2026-11-08,13,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0163,K10,Risk categorisation review,Medium,Low,2034-05-29,GAP00151,2026-09-15,30,2026-10-15,,94,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0164,K09,Periodic KYC updation,Medium,High,2025-08-20,GAP00152,2026-12-05,30,2027-01-04,,13,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0165,K09,Periodic KYC updation,Medium,Low,2026-09-14,GAP00153,2026-11-18,30,2026-12-18,,30,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0166,K02,Address evidence,Medium,Low,2036-12-18,GAP00154,2026-10-24,30,2026-11-23,,55,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0167,K09,Periodic KYC updation,Medium,Medium,2025-09-22,GAP00155,2026-11-27,30,2026-12-27,,21,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0168,K02,Address evidence,Medium,Low,2031-04-13,GAP00156,2026-12-07,30,2027-01-06,,11,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0169,K10,Risk categorisation review,Medium,Low,2034-07-06,GAP00157,2026-12-02,30,2027-01-01,,16,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0170,K01,Identity evidence,High,High,2024-06-25,GAP00158,2026-12-06,10,2026-12-16,,12,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0170,K09,Periodic KYC updation,Medium,High,2024-06-25,GAP00159,2026-09-25,30,2026-10-25,,84,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0171,K09,Periodic KYC updation,Medium,Medium,2026-04-02,GAP00160,2026-11-10,30,2026-12-10,,38,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0172,K10,Risk categorisation review,Medium,Low,2031-08-30,GAP00161,2026-09-24,30,2026-10-24,2026-10-17,23,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0174,K09,Periodic KYC updation,Medium,Medium,2024-12-19,GAP00162,2026-11-06,30,2026-12-06,,42,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0177,K05,Document completeness,Medium,Low,2030-08-05,GAP00163,2026-08-26,30,2026-09-25,,114,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0180,K09,Periodic KYC updation,Medium,High,2026-01-27,GAP00164,2026-12-09,30,2027-01-08,,9,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0180,K10,Risk categorisation review,Medium,High,2026-01-27,GAP00165,2026-12-13,30,2027-01-12,,5,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0181,K02,Address evidence,Medium,Low,2035-12-28,GAP00166,2026-09-24,30,2026-10-24,2026-10-13,19,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0181,K05,Document completeness,Medium,Low,2035-12-28,GAP00167,2026-12-06,30,2027-01-05,,12,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0182,K05,Document completeness,Medium,Low,2031-01-26,GAP00168,2026-12-07,30,2027-01-06,2026-12-10,3,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0183,K06,BO identification and verification,High,Low,2030-01-22,GAP00169,2026-10-12,10,2026-10-22,,67,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0184,K10,Risk categorisation review,Medium,Low,2037-08-07,GAP00170,2026-10-30,30,2026-11-29,2026-11-05,6,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0185,K10,Risk categorisation review,Medium,Low,2036-07-23,GAP00171,2026-11-25,30,2026-12-25,,23,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0186,K10,Risk categorisation review,Medium,Medium,2031-10-05,GAP00172,2026-11-17,30,2026-12-17,2026-12-17,30,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0189,K05,Document completeness,Medium,Low,2026-11-26,GAP00173,2026-09-23,30,2026-10-23,,86,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0189,K09,Periodic KYC updation,Medium,Low,2026-11-26,GAP00174,2026-10-19,30,2026-11-18,,60,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0190,K05,Document completeness,Medium,Medium,2030-11-14,GAP00175,2026-12-04,30,2027-01-03,,14,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0190,K10,Risk categorisation review,Medium,Medium,2030-11-14,GAP00176,2026-11-18,30,2026-12-18,2026-12-16,28,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0191,K04,Duplicate identity reference,High,Low,2037-03-30,GAP00177,2026-10-12,10,2026-10-22,2026-11-05,24,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0191,K10,Risk categorisation review,Medium,Low,2037-03-30,GAP00178,2026-10-18,30,2026-11-17,2026-10-22,4,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0192,K09,Periodic KYC updation,Medium,Low,2027-02-22,GAP00179,2026-10-04,30,2026-11-03,2026-10-27,23,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0193,K10,Risk categorisation review,Medium,Low,2036-03-16,GAP00180,2026-10-15,30,2026-11-14,2026-11-07,23,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0195,K03,Purpose of relationship,Medium,Low,2029-04-22,GAP00181,2026-11-22,30,2026-12-22,,26,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0197,K10,Risk categorisation review,Medium,Medium,2029-03-06,GAP00182,2026-08-24,30,2026-09-23,2026-09-24,31,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0198,K10,Risk categorisation review,Medium,Low,2037-10-21,GAP00183,2026-11-09,30,2026-12-09,,39,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0199,K01,Identity evidence,High,High,2022-03-05,GAP00184,2026-12-17,10,2026-12-27,,1,Open,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0199,K09,Periodic KYC updation,Medium,High,2022-03-05,GAP00185,2026-08-27,30,2026-09-26,2026-10-02,36,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0201,K09,Periodic KYC updation,Medium,Medium,2024-11-25,GAP00186,2026-08-30,30,2026-09-29,,110,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0202,K10,Risk categorisation review,Medium,Low,2028-11-23,GAP00187,2026-09-27,30,2026-10-27,2026-10-20,23,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0203,K09,Periodic KYC updation,Medium,Low,2027-09-15,GAP00188,2026-10-11,30,2026-11-10,2026-11-13,33,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0204,K09,Periodic KYC updation,Medium,Low,2027-04-15,GAP00189,2026-12-08,30,2027-01-07,,10,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0205,K05,Document completeness,Medium,Medium,2026-12-04,GAP00190,2026-09-22,30,2026-10-22,,87,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0205,K09,Periodic KYC updation,Medium,Medium,2026-12-04,GAP00191,2026-12-05,30,2027-01-04,,13,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0205,K10,Risk categorisation review,Medium,Medium,2026-12-04,GAP00192,2026-10-16,30,2026-11-15,,63,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0206,K01,Identity evidence,High,Low,2029-04-04,GAP00193,2026-10-13,10,2026-10-23,2026-11-02,20,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0206,K05,Document completeness,Medium,Low,2029-04-04,GAP00194,2026-11-10,30,2026-12-10,,38,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0206,K06,BO identification and verification,High,Low,2029-04-04,GAP00195,2026-08-24,10,2026-09-03,,116,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0210,K09,Periodic KYC updation,Medium,High,2019-03-17,GAP00196,2026-11-03,30,2026-12-03,,45,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0211,K10,Risk categorisation review,Medium,Low,2036-01-20,GAP00197,2026-09-24,30,2026-10-24,2026-10-27,33,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0212,K01,Identity evidence,High,Low,2028-09-06,GAP00198,2026-12-03,10,2026-12-13,,15,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0212,K10,Risk categorisation review,Medium,Low,2028-09-06,GAP00199,2026-11-03,30,2026-12-03,,45,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0213,K03,Purpose of relationship,Medium,Low,2030-12-17,GAP00200,2026-09-22,30,2026-10-22,,87,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0215,K09,Periodic KYC updation,Medium,Low,2026-08-07,GAP00201,2026-08-28,30,2026-09-27,2026-09-03,6,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0216,K06,BO identification and verification,High,High,2019-11-25,GAP00202,2026-11-08,10,2026-11-18,2026-11-13,5,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0216,K09,Periodic KYC updation,Medium,High,2019-11-25,GAP00203,2026-08-30,30,2026-09-29,2026-10-03,34,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0217,K04,Duplicate identity reference,High,Low,2028-06-10,GAP00204,2026-12-07,10,2026-12-17,,11,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0219,K06,BO identification and verification,High,Low,2025-09-08,GAP00205,2026-12-11,10,2026-12-21,,7,Open,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0219,K09,Periodic KYC updation,Medium,Low,2025-09-08,GAP00206,2026-08-30,30,2026-09-29,,110,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0219,K10,Risk categorisation review,Medium,Low,2025-09-08,GAP00207,2026-09-27,30,2026-10-27,2026-11-10,44,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0220,K09,Periodic KYC updation,Medium,Medium,2026-11-11,GAP00208,2026-10-13,30,2026-11-12,2026-11-22,40,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0220,K10,Risk categorisation review,Medium,Medium,2026-11-11,GAP00209,2026-10-17,30,2026-11-16,,62,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0221,K09,Periodic KYC updation,Medium,Low,2026-09-22,GAP00210,2026-09-19,30,2026-10-19,2026-10-03,14,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0223,K05,Document completeness,Medium,Low,2028-12-29,GAP00211,2026-10-07,30,2026-11-06,2026-10-23,16,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0223,K06,BO identification and verification,High,Low,2028-12-29,GAP00212,2026-11-23,10,2026-12-03,,25,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0224,K10,Risk categorisation review,Medium,Medium,2030-03-11,GAP00213,2026-12-02,30,2027-01-01,,16,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0225,K02,Address evidence,Medium,Low,2030-05-31,GAP00214,2026-11-01,30,2026-12-01,,47,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0225,K05,Document completeness,Medium,Low,2030-05-31,GAP00215,2026-09-26,30,2026-10-26,2026-10-26,30,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0226,K05,Document completeness,Medium,Low,2028-07-25,GAP00216,2026-10-15,30,2026-11-14,,64,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0226,K10,Risk categorisation review,Medium,Low,2028-07-25,GAP00217,2026-11-21,30,2026-12-21,,27,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0227,K10,Risk categorisation review,Medium,Low,2031-06-09,GAP00218,2026-10-15,30,2026-11-14,2026-11-08,24,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0228,K09,Periodic KYC updation,Medium,High,2019-02-26,GAP00219,2026-10-31,30,2026-11-30,2026-11-15,15,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0230,K10,Risk categorisation review,Medium,Low,2031-05-24,GAP00220,2026-12-05,30,2027-01-04,2026-12-10,5,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0233,K09,Periodic KYC updation,Medium,Low,2027-08-10,GAP00221,2026-09-26,30,2026-10-26,,83,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0239,K09,Periodic KYC updation,Medium,Low,2027-03-13,GAP00222,2026-09-13,30,2026-10-13,,96,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0240,K02,Address evidence,Medium,Low,2035-08-24,GAP00223,2026-09-29,30,2026-10-29,,80,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0241,K09,Periodic KYC updation,Medium,Low,2027-11-03,GAP00224,2026-09-07,30,2026-10-07,,102,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0242,K10,Risk categorisation review,Medium,Low,2033-06-16,GAP00225,2026-08-20,30,2026-09-19,,120,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0243,K03,Purpose of relationship,Medium,Low,2031-02-14,GAP00226,2026-10-03,30,2026-11-02,2026-10-16,13,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0244,K02,Address evidence,Medium,Low,2034-05-01,GAP00227,2026-11-01,30,2026-12-01,2026-11-04,3,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0244,K10,Risk categorisation review,Medium,Low,2034-05-01,GAP00228,2026-11-01,30,2026-12-01,,47,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0245,K10,Risk categorisation review,Medium,Low,2029-01-25,GAP00229,2026-11-27,30,2026-12-27,,21,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0248,K06,BO identification and verification,High,Low,2026-11-17,GAP00230,2026-10-06,10,2026-10-16,2026-10-22,16,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0248,K09,Periodic KYC updation,Medium,Low,2026-11-17,GAP00231,2026-10-27,30,2026-11-26,2026-11-02,6,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0248,K10,Risk categorisation review,Medium,Low,2026-11-17,GAP00232,2026-09-19,30,2026-10-19,2026-09-27,8,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0249,K10,Risk categorisation review,Medium,Low,2031-03-07,GAP00233,2026-10-01,30,2026-10-31,,78,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0251,K02,Address evidence,Medium,Low,2032-10-18,GAP00234,2026-10-12,30,2026-11-11,,67,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0251,K10,Risk categorisation review,Medium,Low,2032-10-18,GAP00235,2026-09-15,30,2026-10-15,2026-09-18,3,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0252,K02,Address evidence,Medium,Medium,2029-01-20,GAP00236,2026-12-11,30,2027-01-10,,7,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0254,K04,Duplicate identity reference,High,Low,2036-12-13,GAP00237,2026-09-19,10,2026-09-29,,90,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0255,K09,Periodic KYC updation,Medium,Low,2026-11-26,GAP00238,2026-11-30,30,2026-12-30,,18,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0256,K09,Periodic KYC updation,Medium,Low,2025-07-22,GAP00239,2026-09-12,30,2026-10-12,2026-10-14,32,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0257,K05,Document completeness,Medium,Low,2029-06-22,GAP00240,2026-08-22,30,2026-09-21,,118,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0257,K10,Risk categorisation review,Medium,Low,2029-06-22,GAP00241,2026-08-26,30,2026-09-25,,114,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0258,K10,Risk categorisation review,Medium,Low,2030-10-31,GAP00242,2026-12-06,30,2027-01-05,,12,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0259,K01,Identity evidence,High,Low,2033-10-16,GAP00243,2026-08-29,10,2026-09-08,,111,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0260,K02,Address evidence,Medium,Low,2031-06-20,GAP00244,2026-09-15,30,2026-10-15,2026-10-18,33,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0260,K10,Risk categorisation review,Medium,Low,2031-06-20,GAP00245,2026-10-29,30,2026-11-28,2026-11-05,7,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0261,K05,Document completeness,Medium,Low,2031-09-26,GAP00246,2026-11-02,30,2026-12-02,,46,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0261,K10,Risk categorisation review,Medium,Low,2031-09-26,GAP00247,2026-12-07,30,2027-01-06,,11,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0263,K05,Document completeness,Medium,Low,2035-04-23,GAP00248,2026-10-05,30,2026-11-04,,74,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0263,K10,Risk categorisation review,Medium,Low,2035-04-23,GAP00249,2026-10-14,30,2026-11-13,,65,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0264,K10,Risk categorisation review,Medium,Low,2034-04-16,GAP00250,2026-08-29,30,2026-09-28,2026-09-27,29,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0265,K10,Risk categorisation review,Medium,Low,2034-09-26,GAP00251,2026-11-25,30,2026-12-25,,23,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0267,K10,Risk categorisation review,Medium,Low,2037-03-16,GAP00252,2026-11-04,30,2026-12-04,2026-11-16,12,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0268,K10,Risk categorisation review,Medium,Low,2032-10-14,GAP00253,2026-08-24,30,2026-09-23,,116,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0270,K01,Identity evidence,High,Low,2027-09-03,GAP00254,2026-10-23,10,2026-11-02,2026-11-26,34,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0270,K09,Periodic KYC updation,Medium,Low,2027-09-03,GAP00255,2026-12-06,30,2027-01-05,,12,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0271,K05,Document completeness,Medium,Low,2025-10-09,GAP00256,2026-09-16,30,2026-10-16,2026-10-30,44,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0271,K09,Periodic KYC updation,Medium,Low,2025-10-09,GAP00257,2026-10-10,30,2026-11-09,,69,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0272,K05,Document completeness,Medium,Low,2030-12-20,GAP00258,2026-10-26,30,2026-11-25,,53,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0274,K10,Risk categorisation review,Medium,Medium,2033-06-04,GAP00259,2026-11-14,30,2026-12-14,,34,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0275,K05,Document completeness,Medium,Low,2027-07-04,GAP00260,2026-11-09,30,2026-12-09,2026-11-24,15,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0276,K02,Address evidence,Medium,Low,2029-04-07,GAP00261,2026-11-27,30,2026-12-27,,21,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0277,K10,Risk categorisation review,Medium,Low,2032-01-14,GAP00262,2026-09-15,30,2026-10-15,2026-10-08,23,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0279,K10,Risk categorisation review,Medium,Low,2036-08-19,GAP00263,2026-09-11,30,2026-10-11,,98,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0280,K10,Risk categorisation review,Medium,Low,2031-06-11,GAP00264,2026-09-22,30,2026-10-22,2026-10-20,28,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0282,K09,Periodic KYC updation,Medium,Low,2027-01-30,GAP00265,2026-10-18,30,2026-11-17,,61,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0285,K10,Risk categorisation review,Medium,Low,2031-03-26,GAP00266,2026-08-23,30,2026-09-22,2026-09-17,25,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0289,K05,Document completeness,Medium,Low,2034-02-12,GAP00267,2026-08-26,30,2026-09-25,2026-08-30,4,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0291,K10,Risk categorisation review,Medium,High,2027-03-12,GAP00268,2026-10-16,30,2026-11-15,,63,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0292,K05,Document completeness,Medium,Low,2034-07-07,GAP00269,2026-11-18,30,2026-12-18,,30,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0293,K10,Risk categorisation review,Medium,Low,2031-04-13,GAP00270,2026-08-30,30,2026-09-29,,110,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0295,K10,Risk categorisation review,Medium,Low,2035-03-14,GAP00271,2026-11-30,30,2026-12-30,,18,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0298,K10,Risk categorisation review,Medium,Low,2031-11-07,GAP00272,2026-10-25,30,2026-11-24,,54,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0299,K09,Periodic KYC updation,Medium,Low,2026-10-02,GAP00273,2026-08-24,30,2026-09-23,2026-09-23,30,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0300,K09,Periodic KYC updation,Medium,High,2022-04-11,GAP00274,2026-09-07,30,2026-10-07,,102,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0302,K09,Periodic KYC updation,Medium,High,2021-06-05,GAP00275,2026-10-25,30,2026-11-24,2026-12-04,40,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0302,K10,Risk categorisation review,Medium,High,2021-06-05,GAP00276,2026-09-21,30,2026-10-21,,88,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0304,K10,Risk categorisation review,Medium,Low,2031-03-18,GAP00277,2026-12-11,30,2027-01-10,,7,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0306,K10,Risk categorisation review,Medium,Low,2032-10-26,GAP00278,2026-12-11,30,2027-01-10,,7,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0307,K10,Risk categorisation review,Medium,Low,2036-05-30,GAP00279,2026-10-20,30,2026-11-19,2026-10-29,9,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0311,K05,Document completeness,Medium,Low,2033-08-29,GAP00280,2026-10-19,30,2026-11-18,2026-11-14,26,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0311,K10,Risk categorisation review,Medium,Low,2033-08-29,GAP00281,2026-10-27,30,2026-11-26,,52,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0312,K10,Risk categorisation review,Medium,Low,2034-10-06,GAP00282,2026-09-11,30,2026-10-11,2026-09-20,9,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0313,K05,Document completeness,Medium,Medium,2024-05-23,GAP00283,2026-12-12,30,2027-01-11,,6,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0313,K09,Periodic KYC updation,Medium,Medium,2024-05-23,GAP00284,2026-09-27,30,2026-10-27,,82,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0316,K10,Risk categorisation review,Medium,Low,2036-09-26,GAP00285,2026-09-18,30,2026-10-18,2026-10-31,43,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0320,K05,Document completeness,Medium,Low,2029-10-07,GAP00286,2026-09-01,30,2026-10-01,2026-09-07,6,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0321,K05,Document completeness,Medium,Low,2036-03-18,GAP00287,2026-09-29,30,2026-10-29,,80,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0321,K06,BO identification and verification,High,Low,2036-03-18,GAP00288,2026-11-24,10,2026-12-04,,24,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0321,K10,Risk categorisation review,Medium,Low,2036-03-18,GAP00289,2026-11-23,30,2026-12-23,,25,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0323,K05,Document completeness,Medium,Low,2033-07-09,GAP00290,2026-09-07,30,2026-10-07,2026-10-04,27,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0324,K10,Risk categorisation review,Medium,Low,2028-04-25,GAP00291,2026-09-06,30,2026-10-06,,103,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0325,K01,Identity evidence,High,Low,2030-06-08,GAP00292,2026-09-13,10,2026-09-23,,96,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0325,K05,Document completeness,Medium,Low,2030-06-08,GAP00293,2026-12-08,30,2027-01-07,,10,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0326,K09,Periodic KYC updation,Medium,Low,2027-02-11,GAP00294,2026-09-24,30,2026-10-24,2026-11-05,42,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0327,K06,BO identification and verification,High,Low,2032-08-12,GAP00295,2026-11-17,10,2026-11-27,,31,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0330,K10,Risk categorisation review,Medium,Low,2034-02-05,GAP00296,2026-09-25,30,2026-10-25,,84,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0331,K05,Document completeness,Medium,Low,2027-08-15,GAP00297,2026-12-09,30,2027-01-08,,9,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0331,K09,Periodic KYC updation,Medium,Low,2027-08-15,GAP00298,2026-09-21,30,2026-10-21,,88,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0334,K05,Document completeness,Medium,Low,2034-04-20,GAP00299,2026-10-18,30,2026-11-17,2026-11-02,15,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0336,K09,Periodic KYC updation,Medium,Low,2027-05-14,GAP00300,2026-12-15,30,2027-01-14,,3,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0337,K10,Risk categorisation review,Medium,Low,2030-09-11,GAP00301,2026-10-13,30,2026-11-12,2026-10-19,6,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0338,K09,Periodic KYC updation,Medium,High,2026-09-19,GAP00302,2026-11-01,30,2026-12-01,,47,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0343,K10,Risk categorisation review,Medium,Low,2031-12-16,GAP00303,2026-09-10,30,2026-10-10,,99,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0350,K10,Risk categorisation review,Medium,Low,2033-08-28,GAP00304,2026-10-08,30,2026-11-07,,71,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0351,K10,Risk categorisation review,Medium,Low,2033-09-13,GAP00305,2026-12-10,30,2027-01-09,,8,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0352,K05,Document completeness,Medium,Medium,2033-08-13,GAP00306,2026-08-21,30,2026-09-20,,119,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0353,K09,Periodic KYC updation,Medium,Low,2027-11-03,GAP00307,2026-11-05,30,2026-12-05,2026-11-12,7,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0355,K10,Risk categorisation review,Medium,Low,2036-06-30,GAP00308,2026-09-22,30,2026-10-22,2026-11-01,40,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0356,K05,Document completeness,Medium,Low,2033-06-13,GAP00309,2026-11-23,30,2026-12-23,,25,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0359,K09,Periodic KYC updation,Medium,High,2022-04-29,GAP00310,2026-09-20,30,2026-10-20,,89,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0359,K10,Risk categorisation review,Medium,High,2022-04-29,GAP00311,2026-12-06,30,2027-01-05,2026-12-18,12,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0362,K09,Periodic KYC updation,Medium,High,2020-11-29,GAP00312,2026-10-03,30,2026-11-02,,76,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0362,K10,Risk categorisation review,Medium,High,2020-11-29,GAP00313,2026-10-08,30,2026-11-07,2026-10-18,10,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0364,K10,Risk categorisation review,Medium,Low,2036-02-11,GAP00314,2026-09-23,30,2026-10-23,2026-11-05,43,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0365,K10,Risk categorisation review,Medium,High,2028-11-27,GAP00315,2026-12-12,30,2027-01-11,,6,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0366,K10,Risk categorisation review,Medium,Low,2031-11-30,GAP00316,2026-10-14,30,2026-11-13,,65,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0367,K10,Risk categorisation review,Medium,Low,2034-04-02,GAP00317,2026-11-24,30,2026-12-24,2026-11-26,2,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0368,K10,Risk categorisation review,Medium,Low,2037-05-29,GAP00318,2026-11-03,30,2026-12-03,,45,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0370,K10,Risk categorisation review,Medium,Low,2033-05-12,GAP00319,2026-09-03,30,2026-10-03,,106,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0372,K09,Periodic KYC updation,Medium,Low,2027-04-01,GAP00320,2026-10-05,30,2026-11-04,,74,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0373,K10,Risk categorisation review,Medium,Low,2031-11-02,GAP00321,2026-09-29,30,2026-10-29,2026-10-01,2,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0374,K09,Periodic KYC updation,Medium,Low,2026-07-02,GAP00322,2026-10-22,30,2026-11-21,,57,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0375,K09,Periodic KYC updation,Medium,Low,2027-03-15,GAP00323,2026-08-31,30,2026-09-30,2026-09-17,17,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0376,K10,Risk categorisation review,Medium,Low,2028-03-15,GAP00324,2026-10-05,30,2026-11-04,,74,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0377,K09,Periodic KYC updation,Medium,High,2020-11-30,GAP00325,2026-11-17,30,2026-12-17,,31,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0380,K09,Periodic KYC updation,Medium,Low,2026-01-07,GAP00326,2026-08-24,30,2026-09-23,2026-10-02,39,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0380,K10,Risk categorisation review,Medium,Low,2026-01-07,GAP00327,2026-10-18,30,2026-11-17,2026-11-14,27,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0381,K10,Risk categorisation review,Medium,Low,2029-08-21,GAP00328,2026-10-27,30,2026-11-26,,52,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0382,K05,Document completeness,Medium,Medium,2034-02-26,GAP00329,2026-10-17,30,2026-11-16,,62,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0382,K10,Risk categorisation review,Medium,Medium,2034-02-26,GAP00330,2026-09-21,30,2026-10-21,,88,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0383,K02,Address evidence,Medium,Low,2033-05-10,GAP00331,2026-09-24,30,2026-10-24,,85,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0383,K10,Risk categorisation review,Medium,Low,2033-05-10,GAP00332,2026-10-01,30,2026-10-31,,78,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0384,K09,Periodic KYC updation,Medium,Low,2025-11-20,GAP00333,2026-08-29,30,2026-09-28,,111,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0385,K02,Address evidence,Medium,Low,2033-07-29,GAP00334,2026-11-05,30,2026-12-05,,43,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0385,K04,Duplicate identity reference,High,Low,2033-07-29,GAP00335,2026-09-06,10,2026-09-16,2026-09-24,18,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0388,K09,Periodic KYC updation,Medium,Medium,2026-10-10,GAP00336,2026-09-25,30,2026-10-25,,84,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0388,K10,Risk categorisation review,Medium,Medium,2026-10-10,GAP00337,2026-08-20,30,2026-09-19,,120,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0389,K10,Risk categorisation review,Medium,Low,2035-12-27,GAP00338,2026-12-08,30,2027-01-07,,10,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0391,K01,Identity evidence,High,Low,2032-10-28,GAP00339,2026-09-14,10,2026-09-24,,95,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0391,K10,Risk categorisation review,Medium,Low,2032-10-28,GAP00340,2026-10-21,30,2026-11-20,,58,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0393,K04,Duplicate identity reference,High,Medium,2033-04-18,GAP00341,2026-11-13,10,2026-11-23,,35,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0395,K09,Periodic KYC updation,Medium,Low,2026-11-11,GAP00342,2026-11-01,30,2026-12-01,,47,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0395,K10,Risk categorisation review,Medium,Low,2026-11-11,GAP00343,2026-09-26,30,2026-10-26,,83,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0396,K02,Address evidence,Medium,Low,2028-09-29,GAP00344,2026-09-03,30,2026-10-03,2026-09-22,19,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0397,K09,Periodic KYC updation,Medium,Low,2027-03-19,GAP00345,2026-10-17,30,2026-11-16,2026-11-18,32,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0398,K09,Periodic KYC updation,Medium,Medium,2025-12-24,GAP00346,2026-10-28,30,2026-11-27,,51,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0399,K10,Risk categorisation review,Medium,Low,2028-05-31,GAP00347,2026-11-27,30,2026-12-27,,21,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0401,K05,Document completeness,Medium,High,2028-02-02,GAP00348,2026-08-27,30,2026-09-26,2026-10-05,39,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0402,K09,Periodic KYC updation,Medium,High,2025-05-14,GAP00349,2026-11-26,30,2026-12-26,,22,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0402,K10,Risk categorisation review,Medium,High,2025-05-14,GAP00350,2026-11-09,30,2026-12-09,,39,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0403,K04,Duplicate identity reference,High,Low,2030-04-18,GAP00351,2026-09-25,10,2026-10-05,,84,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0405,K10,Risk categorisation review,Medium,Low,2035-10-02,GAP00352,2026-10-04,30,2026-11-03,,75,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0407,K05,Document completeness,Medium,Medium,2024-03-19,GAP00353,2026-08-20,30,2026-09-19,2026-08-27,7,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0407,K09,Periodic KYC updation,Medium,Medium,2024-03-19,GAP00354,2026-09-04,30,2026-10-04,,105,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0407,K10,Risk categorisation review,Medium,Medium,2024-03-19,GAP00355,2026-11-24,30,2026-12-24,,24,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0408,K10,Risk categorisation review,Medium,Low,2033-08-12,GAP00356,2026-10-18,30,2026-11-17,,61,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0410,K10,Risk categorisation review,Medium,Low,2031-03-21,GAP00357,2026-10-29,30,2026-11-28,,50,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0411,K10,Risk categorisation review,Medium,Low,2032-08-22,GAP00358,2026-09-24,30,2026-10-24,2026-10-18,24,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0412,K05,Document completeness,Medium,Low,2026-09-22,GAP00359,2026-12-02,30,2027-01-01,,16,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0412,K09,Periodic KYC updation,Medium,Low,2026-09-22,GAP00360,2026-11-02,30,2026-12-02,,46,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0413,K10,Risk categorisation review,Medium,Low,2030-07-02,GAP00361,2026-09-04,30,2026-10-04,2026-09-28,24,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0414,K09,Periodic KYC updation,Medium,Low,2027-03-05,GAP00362,2026-10-30,30,2026-11-29,,49,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0414,K10,Risk categorisation review,Medium,Low,2027-03-05,GAP00363,2026-11-07,30,2026-12-07,,41,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0415,K09,Periodic KYC updation,Medium,High,2026-11-09,GAP00364,2026-11-25,30,2026-12-25,,23,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0415,K10,Risk categorisation review,Medium,High,2026-11-09,GAP00365,2026-09-17,30,2026-10-17,2026-10-17,30,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0416,K05,Document completeness,Medium,Low,2035-05-15,GAP00366,2026-10-04,30,2026-11-03,,75,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0417,K05,Document completeness,Medium,Low,2036-05-29,GAP00367,2026-11-04,30,2026-12-04,,44,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0417,K06,BO identification and verification,High,Low,2036-05-29,GAP00368,2026-10-19,10,2026-10-29,,60,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0418,K04,Duplicate identity reference,High,Low,2035-05-31,GAP00369,2026-09-28,10,2026-10-08,,81,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0420,K10,Risk categorisation review,Medium,Low,2029-06-03,GAP00370,2026-10-18,30,2026-11-17,,61,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0423,K03,Purpose of relationship,Medium,Low,2031-09-20,GAP00371,2026-12-13,30,2027-01-12,,5,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0424,K09,Periodic KYC updation,Medium,Low,2027-11-20,GAP00372,2026-12-15,30,2027-01-14,,3,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0424,K10,Risk categorisation review,Medium,Low,2027-11-20,GAP00373,2026-10-24,30,2026-11-23,,55,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0425,K09,Periodic KYC updation,Medium,Low,2026-06-19,GAP00374,2026-08-21,30,2026-09-20,,119,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0426,K09,Periodic KYC updation,Medium,High,2023-01-08,GAP00375,2026-10-28,30,2026-11-27,2026-12-10,43,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0426,K10,Risk categorisation review,Medium,High,2023-01-08,GAP00376,2026-10-15,30,2026-11-14,2026-11-05,21,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0428,K01,Identity evidence,High,High,2018-09-05,GAP00377,2026-09-15,10,2026-09-25,,94,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0428,K09,Periodic KYC updation,Medium,High,2018-09-05,GAP00378,2026-11-28,30,2026-12-28,,20,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0432,K04,Duplicate identity reference,High,Low,2033-02-16,GAP00379,2026-12-03,10,2026-12-13,,15,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0432,K10,Risk categorisation review,Medium,Low,2033-02-16,GAP00380,2026-10-05,30,2026-11-04,,74,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0437,K10,Risk categorisation review,Medium,Low,2036-06-03,GAP00381,2026-11-21,30,2026-12-21,,27,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0438,K03,Purpose of relationship,Medium,High,2019-09-27,GAP00382,2026-10-29,30,2026-11-28,,50,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0438,K07,Potential screening match,High,High,2019-09-27,GAP00383,2026-11-09,10,2026-11-19,,39,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0438,K09,Periodic KYC updation,Medium,High,2019-09-27,GAP00384,2026-11-16,30,2026-12-16,2026-11-17,1,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0439,K09,Periodic KYC updation,Medium,Medium,2025-07-03,GAP00385,2026-09-27,30,2026-10-27,2026-10-20,23,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0439,K10,Risk categorisation review,Medium,Medium,2025-07-03,GAP00386,2026-10-29,30,2026-11-28,,50,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0441,K10,Risk categorisation review,Medium,Low,2037-10-06,GAP00387,2026-08-29,30,2026-09-28,2026-09-02,4,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0445,K09,Periodic KYC updation,Medium,Low,2026-02-15,GAP00388,2026-08-30,30,2026-09-29,,110,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0445,K10,Risk categorisation review,Medium,Low,2026-02-15,GAP00389,2026-09-28,30,2026-10-28,2026-10-23,25,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0446,K09,Periodic KYC updation,Medium,Medium,2025-12-05,GAP00390,2026-09-21,30,2026-10-21,,88,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0446,K10,Risk categorisation review,Medium,Medium,2025-12-05,GAP00391,2026-11-04,30,2026-12-04,,44,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0447,K05,Document completeness,Medium,Low,2032-02-15,GAP00392,2026-10-01,30,2026-10-31,2026-10-10,9,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0447,K10,Risk categorisation review,Medium,Low,2032-02-15,GAP00393,2026-09-04,30,2026-10-04,,105,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0448,K09,Periodic KYC updation,Medium,Medium,2026-12-12,GAP00394,2026-08-30,30,2026-09-29,,110,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0449,K10,Risk categorisation review,Medium,Low,2030-04-07,GAP00395,2026-09-15,30,2026-10-15,,94,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0451,K04,Duplicate identity reference,High,Low,2033-03-03,GAP00396,2026-11-02,10,2026-11-12,2026-11-30,28,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0453,K09,Periodic KYC updation,Medium,High,2024-02-06,GAP00397,2026-11-01,30,2026-12-01,,47,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0454,K05,Document completeness,Medium,High,2025-07-08,GAP00398,2026-10-05,30,2026-11-04,,74,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0454,K09,Periodic KYC updation,Medium,High,2025-07-08,GAP00399,2026-09-24,30,2026-10-24,2026-11-06,43,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0454,K10,Risk categorisation review,Medium,High,2025-07-08,GAP00400,2026-10-22,30,2026-11-21,,57,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0455,K09,Periodic KYC updation,Medium,Low,2026-08-10,GAP00401,2026-11-22,30,2026-12-22,,26,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0456,K02,Address evidence,Medium,Low,2026-03-17,GAP00402,2026-09-24,30,2026-10-24,,85,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0456,K09,Periodic KYC updation,Medium,Low,2026-03-17,GAP00403,2026-09-08,30,2026-10-08,,101,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0456,K10,Risk categorisation review,Medium,Low,2026-03-17,GAP00404,2026-08-21,30,2026-09-20,2026-09-18,28,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0457,K05,Document completeness,Medium,Low,2028-02-10,GAP00405,2026-10-16,30,2026-11-15,,63,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0457,K10,Risk categorisation review,Medium,Low,2028-02-10,GAP00406,2026-09-10,30,2026-10-10,,99,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0458,K09,Periodic KYC updation,Medium,High,2026-10-25,GAP00407,2026-11-23,30,2026-12-23,,25,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0460,K10,Risk categorisation review,Medium,Low,2033-08-11,GAP00408,2026-12-05,30,2027-01-04,,13,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0462,K10,Risk categorisation review,Medium,Low,2033-03-31,GAP00409,2026-09-20,30,2026-10-20,2026-10-13,23,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0463,K02,Address evidence,Medium,Medium,2029-06-01,GAP00410,2026-09-02,30,2026-10-02,,107,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0463,K10,Risk categorisation review,Medium,Medium,2029-06-01,GAP00411,2026-09-07,30,2026-10-07,,102,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0464,K09,Periodic KYC updation,Medium,Medium,2024-01-05,GAP00412,2026-10-15,30,2026-11-14,,64,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0465,K10,Risk categorisation review,Medium,Low,2037-01-27,GAP00413,2026-11-17,30,2026-12-17,2026-12-08,21,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0468,K10,Risk categorisation review,Medium,Low,2034-04-23,GAP00414,2026-10-07,30,2026-11-06,,72,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0470,K05,Document completeness,Medium,Low,2030-06-14,GAP00415,2026-09-20,30,2026-10-20,,89,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0470,K06,BO identification and verification,High,Low,2030-06-14,GAP00416,2026-09-26,10,2026-10-06,,83,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0473,K10,Risk categorisation review,Medium,Low,2028-05-25,GAP00417,2026-11-15,30,2026-12-15,,33,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0475,K10,Risk categorisation review,Medium,Low,2033-07-16,GAP00418,2026-10-13,30,2026-11-12,,66,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0477,K05,Document completeness,Medium,Medium,2029-11-29,GAP00419,2026-09-19,30,2026-10-19,,90,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0477,K10,Risk categorisation review,Medium,Medium,2029-11-29,GAP00420,2026-10-23,30,2026-11-22,,56,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0478,K01,Identity evidence,High,Low,2031-06-20,GAP00421,2026-09-11,10,2026-09-21,,98,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0478,K10,Risk categorisation review,Medium,Low,2031-06-20,GAP00422,2026-11-10,30,2026-12-10,,38,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0481,K05,Document completeness,Medium,Low,2031-05-20,GAP00423,2026-11-27,30,2026-12-27,,21,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0483,K05,Document completeness,Medium,Low,2028-07-12,GAP00424,2026-09-23,30,2026-10-23,2026-10-13,20,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0484,K10,Risk categorisation review,Medium,Low,2034-11-25,GAP00425,2026-10-15,30,2026-11-14,,64,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0485,K01,Identity evidence,High,Low,2028-02-20,GAP00426,2026-11-01,10,2026-11-11,2026-11-05,4,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0485,K10,Risk categorisation review,Medium,Low,2028-02-20,GAP00427,2026-11-01,30,2026-12-01,,47,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0486,K09,Periodic KYC updation,Medium,High,2019-04-23,GAP00428,2026-09-22,30,2026-10-22,2026-10-28,36,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0486,K10,Risk categorisation review,Medium,High,2019-04-23,GAP00429,2026-11-25,30,2026-12-25,2026-12-12,17,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0487,K03,Purpose of relationship,Medium,Low,2028-06-22,GAP00430,2026-10-22,30,2026-11-21,2026-11-13,22,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0487,K10,Risk categorisation review,Medium,Low,2028-06-22,GAP00431,2026-11-03,30,2026-12-03,2026-12-06,33,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0490,K05,Document completeness,Medium,High,2028-04-18,GAP00432,2026-12-15,30,2027-01-14,,3,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0491,K06,BO identification and verification,High,High,2027-10-10,GAP00433,2026-09-02,10,2026-09-12,2026-10-17,45,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0491,K10,Risk categorisation review,Medium,High,2027-10-10,GAP00434,2026-10-22,30,2026-11-21,,57,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0492,K04,Duplicate identity reference,High,Low,2034-05-22,GAP00435,2026-09-29,10,2026-10-09,,80,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0493,K01,Identity evidence,High,Low,2031-10-25,GAP00436,2026-12-13,10,2026-12-23,,5,Open,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0493,K10,Risk categorisation review,Medium,Low,2031-10-25,GAP00437,2026-09-17,30,2026-10-17,,92,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0494,K05,Document completeness,Medium,Low,2030-04-28,GAP00438,2026-10-17,30,2026-11-16,,62,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0494,K06,BO identification and verification,High,Low,2030-04-28,GAP00439,2026-12-04,10,2026-12-14,,14,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0494,K10,Risk categorisation review,Medium,Low,2030-04-28,GAP00440,2026-09-21,30,2026-10-21,,88,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0496,K10,Risk categorisation review,Medium,Low,2031-12-05,GAP00441,2026-09-02,30,2026-10-02,,107,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0497,K01,Identity evidence,High,Low,2031-04-06,GAP00442,2026-12-01,10,2026-12-11,,17,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0498,K04,Duplicate identity reference,High,Low,2033-12-05,GAP00443,2026-09-15,10,2026-09-25,,94,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0498,K10,Risk categorisation review,Medium,Low,2033-12-05,GAP00444,2026-10-12,30,2026-11-11,,67,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0499,K05,Document completeness,Medium,Low,2030-01-24,GAP00445,2026-11-05,30,2026-12-05,,43,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0500,K09,Periodic KYC updation,Medium,Low,2026-06-23,GAP00446,2026-09-21,30,2026-10-21,,88,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0502,K01,Identity evidence,High,Medium,2029-12-23,GAP00447,2026-09-08,10,2026-09-18,,101,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0503,K09,Periodic KYC updation,Medium,Low,2027-04-12,GAP00448,2026-09-19,30,2026-10-19,,90,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0509,K04,Duplicate identity reference,High,Low,2029-04-13,GAP00449,2026-11-12,10,2026-11-22,,36,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0509,K05,Document completeness,Medium,Low,2029-04-13,GAP00450,2026-09-29,30,2026-10-29,,80,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0509,K06,BO identification and verification,High,Low,2029-04-13,GAP00451,2026-11-07,10,2026-11-17,2026-11-09,2,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0509,K10,Risk categorisation review,Medium,Low,2029-04-13,GAP00452,2026-09-15,30,2026-10-15,,94,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0510,K10,Risk categorisation review,Medium,Low,2034-04-08,GAP00453,2026-09-12,30,2026-10-12,2026-10-26,44,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0511,K09,Periodic KYC updation,Medium,High,2025-07-04,GAP00454,2026-11-15,30,2026-12-15,2026-12-11,26,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0512,K04,Duplicate identity reference,High,Low,2032-11-19,GAP00455,2026-10-05,10,2026-10-15,,74,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0512,K10,Risk categorisation review,Medium,Low,2032-11-19,GAP00456,2026-10-24,30,2026-11-23,,55,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0513,K05,Document completeness,Medium,Medium,2030-01-11,GAP00457,2026-10-14,30,2026-11-13,2026-10-30,16,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0513,K10,Risk categorisation review,Medium,Medium,2030-01-11,GAP00458,2026-10-02,30,2026-11-01,,77,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0514,K10,Risk categorisation review,Medium,Low,2032-12-01,GAP00459,2026-08-29,30,2026-09-28,2026-09-11,13,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0515,K05,Document completeness,Medium,Medium,2028-12-05,GAP00460,2026-11-18,30,2026-12-18,,30,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0515,K10,Risk categorisation review,Medium,Medium,2028-12-05,GAP00461,2026-11-25,30,2026-12-25,,23,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0516,K10,Risk categorisation review,Medium,Low,2034-01-18,GAP00462,2026-10-13,30,2026-11-12,2026-11-02,20,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0517,K10,Risk categorisation review,Medium,Low,2028-12-01,GAP00463,2026-10-25,30,2026-11-24,2026-12-09,45,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0518,K05,Document completeness,Medium,Low,2034-05-29,GAP00464,2026-10-18,30,2026-11-17,,61,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0519,K10,Risk categorisation review,Medium,Low,2029-10-14,GAP00465,2026-12-04,30,2027-01-03,,14,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0520,K06,BO identification and verification,High,Low,2027-08-31,GAP00466,2026-12-14,10,2026-12-24,,4,Open,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0525,K04,Duplicate identity reference,High,Low,2035-11-27,GAP00467,2026-08-23,10,2026-09-02,,117,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0525,K10,Risk categorisation review,Medium,Low,2035-11-27,GAP00468,2026-08-30,30,2026-09-29,,110,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0526,K02,Address evidence,Medium,Low,2033-12-03,GAP00469,2026-11-26,30,2026-12-26,,22,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0528,K05,Document completeness,Medium,Medium,2030-04-27,GAP00470,2026-11-14,30,2026-12-14,2026-11-17,3,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0528,K10,Risk categorisation review,Medium,Medium,2030-04-27,GAP00471,2026-09-12,30,2026-10-12,,97,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0529,K03,Purpose of relationship,Medium,Low,2033-02-16,GAP00472,2026-11-13,30,2026-12-13,,35,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0530,K10,Risk categorisation review,Medium,Low,2034-02-13,GAP00473,2026-11-12,30,2026-12-12,,36,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0533,K09,Periodic KYC updation,Medium,High,2017-11-20,GAP00474,2026-11-17,30,2026-12-17,,31,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0535,K10,Risk categorisation review,Medium,Low,2034-02-07,GAP00475,2026-12-10,30,2027-01-09,,8,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0536,K09,Periodic KYC updation,Medium,Medium,2025-09-15,GAP00476,2026-11-13,30,2026-12-13,2026-12-14,31,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0537,K10,Risk categorisation review,Medium,Low,2033-08-24,GAP00477,2026-12-14,30,2027-01-13,,4,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0538,K06,BO identification and verification,High,Medium,2024-12-22,GAP00478,2026-12-11,10,2026-12-21,2026-12-17,6,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0538,K09,Periodic KYC updation,Medium,Medium,2024-12-22,GAP00479,2026-10-13,30,2026-11-12,,66,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0538,K10,Risk categorisation review,Medium,Medium,2024-12-22,GAP00480,2026-12-01,30,2026-12-31,2026-12-10,9,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0540,K10,Risk categorisation review,Medium,Low,2036-09-12,GAP00481,2026-11-05,30,2026-12-05,,43,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0541,K10,Risk categorisation review,Medium,Low,2030-03-22,GAP00482,2026-09-05,30,2026-10-05,,104,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0543,K09,Periodic KYC updation,Medium,Low,2026-12-17,GAP00483,2026-12-07,30,2027-01-06,,11,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0544,K10,Risk categorisation review,Medium,Medium,2030-03-23,GAP00484,2026-09-15,30,2026-10-15,,94,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0545,K03,Purpose of relationship,Medium,Low,2029-03-16,GAP00485,2026-10-08,30,2026-11-07,2026-10-11,3,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0546,K03,Purpose of relationship,Medium,Low,2028-05-12,GAP00486,2026-11-17,30,2026-12-17,,31,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0548,K02,Address evidence,Medium,Low,2030-11-13,GAP00487,2026-10-16,30,2026-11-15,,63,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0548,K10,Risk categorisation review,Medium,Low,2030-11-13,GAP00488,2026-11-29,30,2026-12-29,,19,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0550,K01,Identity evidence,High,Medium,2030-11-05,GAP00489,2026-11-11,10,2026-11-21,,37,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0551,K01,Identity evidence,High,Low,2035-05-30,GAP00490,2026-10-22,10,2026-11-01,,57,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0552,K09,Periodic KYC updation,Medium,Low,2027-02-06,GAP00491,2026-10-15,30,2026-11-14,,64,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0553,K09,Periodic KYC updation,Medium,Medium,2024-11-20,GAP00492,2026-10-21,30,2026-11-20,,58,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0553,K10,Risk categorisation review,Medium,Medium,2024-11-20,GAP00493,2026-09-22,30,2026-10-22,,87,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0557,K10,Risk categorisation review,Medium,Low,2029-11-01,GAP00494,2026-09-18,30,2026-10-18,,91,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0560,K01,Identity evidence,High,Low,2031-03-21,GAP00495,2026-10-07,10,2026-10-17,,72,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0561,K10,Risk categorisation review,Medium,Low,2028-04-30,GAP00496,2026-11-06,30,2026-12-06,,42,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0563,K05,Document completeness,Medium,Low,2028-12-29,GAP00497,2026-11-27,30,2026-12-27,,21,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0563,K10,Risk categorisation review,Medium,Low,2028-12-29,GAP00498,2026-09-06,30,2026-10-06,,103,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0565,K10,Risk categorisation review,Medium,Low,2030-07-21,GAP00499,2026-10-27,30,2026-11-26,,52,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0566,K03,Purpose of relationship,Medium,Low,2036-12-18,GAP00500,2026-11-30,30,2026-12-30,,18,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0566,K10,Risk categorisation review,Medium,Low,2036-12-18,GAP00501,2026-11-12,30,2026-12-12,2026-12-02,20,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0567,K09,Periodic KYC updation,Medium,Low,2027-09-26,GAP00502,2026-12-18,30,2027-01-17,,0,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0567,K10,Risk categorisation review,Medium,Low,2027-09-26,GAP00503,2026-12-12,30,2027-01-11,,6,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0568,K03,Purpose of relationship,Medium,Low,2031-08-16,GAP00504,2026-09-27,30,2026-10-27,2026-10-12,15,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0568,K05,Document completeness,Medium,Low,2031-08-16,GAP00505,2026-10-29,30,2026-11-28,2026-11-29,31,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0568,K10,Risk categorisation review,Medium,Low,2031-08-16,GAP00506,2026-10-12,30,2026-11-11,,67,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0569,K09,Periodic KYC updation,Medium,Low,2027-05-19,GAP00507,2026-11-04,30,2026-12-04,2026-11-29,25,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0569,K10,Risk categorisation review,Medium,Low,2027-05-19,GAP00508,2026-09-06,30,2026-10-06,,103,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0570,K09,Periodic KYC updation,Medium,Low,2026-12-16,GAP00509,2026-10-23,30,2026-11-22,,56,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0571,K07,Potential screening match,High,High,2024-10-11,GAP00510,2026-09-27,10,2026-10-07,,82,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0571,K09,Periodic KYC updation,Medium,High,2024-10-11,GAP00511,2026-08-24,30,2026-09-23,2026-10-01,38,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0572,K10,Risk categorisation review,Medium,Low,2032-09-25,GAP00512,2026-09-14,30,2026-10-14,2026-10-04,20,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0573,K09,Periodic KYC updation,Medium,High,2017-07-15,GAP00513,2026-12-05,30,2027-01-04,,13,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0574,K03,Purpose of relationship,Medium,Medium,2029-11-30,GAP00514,2026-10-23,30,2026-11-22,2026-11-03,11,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0575,K09,Periodic KYC updation,Medium,High,2021-09-22,GAP00515,2026-10-28,30,2026-11-27,2026-12-03,36,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0576,K06,BO identification and verification,High,Low,2026-09-09,GAP00516,2026-11-10,10,2026-11-20,,38,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0576,K09,Periodic KYC updation,Medium,Low,2026-09-09,GAP00517,2026-10-21,30,2026-11-20,,58,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0580,K10,Risk categorisation review,Medium,Low,2029-06-15,GAP00518,2026-10-27,30,2026-11-26,2026-11-24,28,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0583,K02,Address evidence,Medium,Low,2033-09-29,GAP00519,2026-11-22,30,2026-12-22,,26,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0583,K10,Risk categorisation review,Medium,Low,2033-09-29,GAP00520,2026-10-08,30,2026-11-07,2026-11-14,37,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0586,K10,Risk categorisation review,Medium,Low,2034-12-07,GAP00521,2026-11-27,30,2026-12-27,,21,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0587,K04,Duplicate identity reference,High,Medium,2024-07-18,GAP00522,2026-09-25,10,2026-10-05,2026-09-27,2,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0587,K09,Periodic KYC updation,Medium,Medium,2024-07-18,GAP00523,2026-11-15,30,2026-12-15,2026-12-17,32,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0587,K10,Risk categorisation review,Medium,Medium,2024-07-18,GAP00524,2026-09-04,30,2026-10-04,,105,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0589,K05,Document completeness,Medium,Low,2025-11-01,GAP00525,2026-11-10,30,2026-12-10,,38,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0589,K06,BO identification and verification,High,Low,2025-11-01,GAP00526,2026-10-13,10,2026-10-23,,66,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0589,K09,Periodic KYC updation,Medium,Low,2025-11-01,GAP00527,2026-11-20,30,2026-12-20,,28,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0590,K09,Periodic KYC updation,Medium,Low,2027-06-08,GAP00528,2026-11-09,30,2026-12-09,2026-11-28,19,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0593,K05,Document completeness,Medium,Low,2027-07-11,GAP00529,2026-12-08,30,2027-01-07,,10,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0593,K06,BO identification and verification,High,Low,2027-07-11,GAP00530,2026-11-20,10,2026-11-30,2026-11-26,6,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0594,K10,Risk categorisation review,Medium,Low,2033-04-12,GAP00531,2026-09-04,30,2026-10-04,,105,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0595,K10,Risk categorisation review,Medium,Low,2029-05-04,GAP00532,2026-08-26,30,2026-09-25,,114,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0596,K10,Risk categorisation review,Medium,Low,2033-09-15,GAP00533,2026-11-23,30,2026-12-23,2026-11-29,6,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0598,K09,Periodic KYC updation,Medium,Low,2027-09-05,GAP00534,2026-12-13,30,2027-01-12,,5,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0599,K06,BO identification and verification,High,Low,2032-06-01,GAP00535,2026-10-31,10,2026-11-10,,48,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0600,K04,Duplicate identity reference,High,Low,2034-12-19,GAP00536,2026-11-13,10,2026-11-23,,35,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0601,K10,Risk categorisation review,Medium,Low,2037-05-25,GAP00537,2026-09-27,30,2026-10-27,,82,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0603,K09,Periodic KYC updation,Medium,High,2026-08-04,GAP00538,2026-09-19,30,2026-10-19,2026-10-26,37,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0603,K10,Risk categorisation review,Medium,High,2026-08-04,GAP00539,2026-11-27,30,2026-12-27,,21,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0605,K09,Periodic KYC updation,Medium,Medium,2024-06-02,GAP00540,2026-10-24,30,2026-11-23,2026-10-31,7,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0606,K05,Document completeness,Medium,High,2018-08-05,GAP00541,2026-12-04,30,2027-01-03,,14,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0606,K09,Periodic KYC updation,Medium,High,2018-08-05,GAP00542,2026-10-11,30,2026-11-10,,68,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0606,K10,Risk categorisation review,Medium,High,2018-08-05,GAP00543,2026-08-26,30,2026-09-25,2026-09-22,27,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0607,K05,Document completeness,Medium,Low,2037-11-21,GAP00544,2026-10-31,30,2026-11-30,,48,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0607,K10,Risk categorisation review,Medium,Low,2037-11-21,GAP00545,2026-10-27,30,2026-11-26,2026-11-20,24,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0608,K06,BO identification and verification,High,Medium,2031-10-20,GAP00546,2026-09-14,10,2026-09-24,,95,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0609,K10,Risk categorisation review,Medium,Low,2035-05-24,GAP00547,2026-08-29,30,2026-09-28,,111,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0611,K09,Periodic KYC updation,Medium,Low,2027-06-27,GAP00548,2026-12-15,30,2027-01-14,,3,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0611,K10,Risk categorisation review,Medium,Low,2027-06-27,GAP00549,2026-12-09,30,2027-01-08,,9,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0612,K10,Risk categorisation review,Medium,Low,2030-06-21,GAP00550,2026-10-28,30,2026-11-27,2026-11-18,21,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0613,K08,PEP enhanced review,High,High,2020-12-26,GAP00551,2026-09-04,10,2026-09-14,,105,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0613,K09,Periodic KYC updation,Medium,High,2020-12-26,GAP00552,2026-09-10,30,2026-10-10,,99,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0614,K01,Identity evidence,High,Low,2033-01-27,GAP00553,2026-11-15,10,2026-11-25,2026-11-16,1,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0614,K10,Risk categorisation review,Medium,Low,2033-01-27,GAP00554,2026-09-16,30,2026-10-16,,93,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0615,K01,Identity evidence,High,Low,2030-11-15,GAP00555,2026-11-17,10,2026-11-27,,31,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0617,K05,Document completeness,Medium,Low,2030-07-31,GAP00556,2026-09-19,30,2026-10-19,,90,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0618,K09,Periodic KYC updation,Medium,Medium,2024-02-06,GAP00557,2026-09-20,30,2026-10-20,,89,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0619,K05,Document completeness,Medium,Medium,2033-10-24,GAP00558,2026-10-02,30,2026-11-01,2026-10-30,28,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0619,K10,Risk categorisation review,Medium,Medium,2033-10-24,GAP00559,2026-10-28,30,2026-11-27,,51,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0620,K09,Periodic KYC updation,Medium,High,2022-04-09,GAP00560,2026-11-30,30,2026-12-30,,18,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0620,K10,Risk categorisation review,Medium,High,2022-04-09,GAP00561,2026-09-21,30,2026-10-21,,88,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0621,K05,Document completeness,Medium,Low,2030-01-30,GAP00562,2026-09-03,30,2026-10-03,,106,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0623,K06,BO identification and verification,High,Low,2029-06-06,GAP00563,2026-11-27,10,2026-12-07,,21,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0625,K10,Risk categorisation review,Medium,Low,2029-09-17,GAP00564,2026-11-18,30,2026-12-18,2026-11-29,11,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0628,K09,Periodic KYC updation,Medium,Low,2026-11-04,GAP00565,2026-11-07,30,2026-12-07,,41,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0628,K10,Risk categorisation review,Medium,Low,2026-11-04,GAP00566,2026-12-07,30,2027-01-06,,11,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0630,K10,Risk categorisation review,Medium,Low,2033-06-23,GAP00567,2026-10-18,30,2026-11-17,2026-10-27,9,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0631,K09,Periodic KYC updation,Medium,Low,2026-10-28,GAP00568,2026-12-11,30,2027-01-10,,7,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0634,K09,Periodic KYC updation,Medium,Low,2026-07-06,GAP00569,2026-10-02,30,2026-11-01,,77,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0636,K09,Periodic KYC updation,Medium,Medium,2026-10-04,GAP00570,2026-10-07,30,2026-11-06,2026-11-01,25,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0637,K10,Risk categorisation review,Medium,Low,2027-12-23,GAP00571,2026-11-05,30,2026-12-05,,43,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0638,K05,Document completeness,Medium,Medium,2034-06-30,GAP00572,2026-11-16,30,2026-12-16,2026-11-20,4,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0639,K10,Risk categorisation review,Medium,Low,2026-12-19,GAP00573,2026-10-27,30,2026-11-26,2026-11-22,26,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0642,K05,Document completeness,Medium,Low,2028-05-02,GAP00574,2026-08-27,30,2026-09-26,2026-08-30,3,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0642,K10,Risk categorisation review,Medium,Low,2028-05-02,GAP00575,2026-12-10,30,2027-01-09,,8,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0643,K10,Risk categorisation review,Medium,Low,2029-05-04,GAP00576,2026-10-20,30,2026-11-19,,59,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0645,K02,Address evidence,Medium,Low,2028-08-17,GAP00577,2026-11-03,30,2026-12-03,,45,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0646,K05,Document completeness,Medium,Low,2026-11-14,GAP00578,2026-08-31,30,2026-09-30,,109,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0646,K09,Periodic KYC updation,Medium,Low,2026-11-14,GAP00579,2026-10-13,30,2026-11-12,2026-11-20,38,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0647,K02,Address evidence,Medium,Low,2033-07-04,GAP00580,2026-11-29,30,2026-12-29,,19,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0649,K10,Risk categorisation review,Medium,Low,2028-05-23,GAP00581,2026-10-05,30,2026-11-04,2026-10-17,12,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0650,K09,Periodic KYC updation,Medium,High,2023-02-01,GAP00582,2026-08-26,30,2026-09-25,,114,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0651,K07,Potential screening match,High,High,2023-08-17,GAP00583,2026-10-24,10,2026-11-03,,55,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0651,K09,Periodic KYC updation,Medium,High,2023-08-17,GAP00584,2026-12-03,30,2027-01-02,2026-12-05,2,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0652,K05,Document completeness,Medium,Medium,2026-12-24,GAP00585,2026-11-12,30,2026-12-12,2026-11-28,16,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0653,K09,Periodic KYC updation,Medium,Medium,2024-10-08,GAP00586,2026-11-01,30,2026-12-01,2026-11-12,11,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0654,K10,Risk categorisation review,Medium,Low,2036-11-22,GAP00587,2026-12-14,30,2027-01-13,,4,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0655,K10,Risk categorisation review,Medium,Low,2029-11-27,GAP00588,2026-09-15,30,2026-10-15,2026-10-01,16,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0656,K06,BO identification and verification,High,Low,2034-05-31,GAP00589,2026-09-07,10,2026-09-17,2026-09-13,6,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0658,K04,Duplicate identity reference,High,Medium,2025-11-19,GAP00590,2026-12-06,10,2026-12-16,,12,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0658,K09,Periodic KYC updation,Medium,Medium,2025-11-19,GAP00591,2026-10-17,30,2026-11-16,,62,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0659,K07,Potential screening match,High,High,2028-09-27,GAP00592,2026-11-23,10,2026-12-03,,25,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0660,K09,Periodic KYC updation,Medium,Medium,2025-12-22,GAP00593,2026-11-06,30,2026-12-06,,42,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0660,K10,Risk categorisation review,Medium,Medium,2025-12-22,GAP00594,2026-10-15,30,2026-11-14,,64,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0661,K05,Document completeness,Medium,Low,2035-07-24,GAP00595,2026-10-21,30,2026-11-20,,58,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0663,K05,Document completeness,Medium,Low,2037-02-14,GAP00596,2026-10-19,30,2026-11-18,,60,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0664,K05,Document completeness,Medium,Low,2025-07-29,GAP00597,2026-12-05,30,2027-01-04,,13,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0664,K09,Periodic KYC updation,Medium,Low,2025-07-29,GAP00598,2026-12-04,30,2027-01-03,,14,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0664,K10,Risk categorisation review,Medium,Low,2025-07-29,GAP00599,2026-10-23,30,2026-11-22,2026-12-01,39,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0665,K10,Risk categorisation review,Medium,Low,2028-11-28,GAP00600,2026-08-23,30,2026-09-22,,117,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0666,K09,Periodic KYC updation,Medium,Low,2026-11-27,GAP00601,2026-11-14,30,2026-12-14,2026-12-08,24,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0668,K09,Periodic KYC updation,Medium,Low,2027-11-10,GAP00602,2026-10-02,30,2026-11-01,2026-10-20,18,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0669,K09,Periodic KYC updation,Medium,High,2018-08-30,GAP00603,2026-08-26,30,2026-09-25,,114,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0669,K10,Risk categorisation review,Medium,High,2018-08-30,GAP00604,2026-10-29,30,2026-11-28,,50,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0672,K10,Risk categorisation review,Medium,Low,2033-04-02,GAP00605,2026-11-26,30,2026-12-26,,22,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0674,K10,Risk categorisation review,Medium,Low,2030-04-11,GAP00606,2026-11-02,30,2026-12-02,,46,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0676,K05,Document completeness,Medium,Low,2037-05-28,GAP00607,2026-12-04,30,2027-01-03,,14,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0677,K07,Potential screening match,High,High,2026-12-25,GAP00608,2026-10-08,10,2026-10-18,,71,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0677,K10,Risk categorisation review,Medium,High,2026-12-25,GAP00609,2026-09-14,30,2026-10-14,2026-10-25,41,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0678,K10,Risk categorisation review,Medium,Low,2030-09-30,GAP00610,2026-12-16,30,2027-01-15,,2,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0679,K05,Document completeness,Medium,Low,2031-04-18,GAP00611,2026-08-22,30,2026-09-21,,118,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0680,K09,Periodic KYC updation,Medium,Low,2026-06-30,GAP00612,2026-08-21,30,2026-09-20,2026-09-20,30,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0681,K05,Document completeness,Medium,Low,2029-07-13,GAP00613,2026-11-02,30,2026-12-02,2026-11-29,27,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0682,K05,Document completeness,Medium,Low,2028-04-17,GAP00614,2026-09-14,30,2026-10-14,,95,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0682,K10,Risk categorisation review,Medium,Low,2028-04-17,GAP00615,2026-08-24,30,2026-09-23,,116,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0683,K01,Identity evidence,High,Low,2030-11-23,GAP00616,2026-10-07,10,2026-10-17,,72,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0685,K10,Risk categorisation review,Medium,Low,2032-02-21,GAP00617,2026-09-25,30,2026-10-25,,84,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0686,K08,PEP enhanced review,High,High,2023-05-02,GAP00618,2026-10-31,10,2026-11-10,2026-11-23,23,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0686,K09,Periodic KYC updation,Medium,High,2023-05-02,GAP00619,2026-10-26,30,2026-11-25,2026-12-10,45,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0687,K10,Risk categorisation review,Medium,Low,2035-06-26,GAP00620,2026-09-30,30,2026-10-30,,79,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0688,K10,Risk categorisation review,Medium,Low,2031-06-25,GAP00621,2026-12-06,30,2027-01-05,,12,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0689,K05,Document completeness,Medium,Low,2037-10-28,GAP00622,2026-11-16,30,2026-12-16,,32,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0690,K02,Address evidence,Medium,Low,2032-03-29,GAP00623,2026-10-08,30,2026-11-07,,71,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0690,K04,Duplicate identity reference,High,Low,2032-03-29,GAP00624,2026-10-22,10,2026-11-01,,57,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0691,K05,Document completeness,Medium,Low,2032-08-05,GAP00625,2026-12-01,30,2026-12-31,,17,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0691,K10,Risk categorisation review,Medium,Low,2032-08-05,GAP00626,2026-10-29,30,2026-11-28,,50,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0692,K10,Risk categorisation review,Medium,Low,2030-09-05,GAP00627,2026-11-19,30,2026-12-19,,29,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0693,K05,Document completeness,Medium,Low,2030-05-19,GAP00628,2026-11-20,30,2026-12-20,2026-12-17,27,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0693,K10,Risk categorisation review,Medium,Low,2030-05-19,GAP00629,2026-09-26,30,2026-10-26,,83,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0694,K10,Risk categorisation review,Medium,Low,2032-02-16,GAP00630,2026-11-17,30,2026-12-17,2026-12-14,27,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0695,K05,Document completeness,Medium,Low,2033-01-30,GAP00631,2026-12-16,30,2027-01-15,,2,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0696,K02,Address evidence,Medium,Low,2029-01-18,GAP00632,2026-11-22,30,2026-12-22,,26,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0697,K05,Document completeness,Medium,Medium,2025-09-25,GAP00633,2026-09-06,30,2026-10-06,,103,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0697,K09,Periodic KYC updation,Medium,Medium,2025-09-25,GAP00634,2026-10-26,30,2026-11-25,,53,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0699,K10,Risk categorisation review,Medium,Low,2031-09-05,GAP00635,2026-08-30,30,2026-09-29,,110,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0700,K02,Address evidence,Medium,Medium,2031-04-06,GAP00636,2026-12-01,30,2026-12-31,,17,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0701,K10,Risk categorisation review,Medium,Low,2030-10-17,GAP00637,2026-09-01,30,2026-10-01,2026-09-20,19,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0702,K09,Periodic KYC updation,Medium,High,2024-12-31,GAP00638,2026-11-03,30,2026-12-03,,45,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0704,K09,Periodic KYC updation,Medium,Low,2026-11-14,GAP00639,2026-10-31,30,2026-11-30,,48,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0705,K03,Purpose of relationship,Medium,Low,2030-09-29,GAP00640,2026-10-29,30,2026-11-28,2026-11-06,8,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0706,K09,Periodic KYC updation,Medium,Medium,2024-08-02,GAP00641,2026-12-15,30,2027-01-14,,3,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0707,K05,Document completeness,Medium,Low,2032-08-03,GAP00642,2026-11-01,30,2026-12-01,,47,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0707,K10,Risk categorisation review,Medium,Low,2032-08-03,GAP00643,2026-10-22,30,2026-11-21,2026-10-29,7,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0708,K05,Document completeness,Medium,Medium,2034-07-15,GAP00644,2026-10-26,30,2026-11-25,,53,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0709,K01,Identity evidence,High,High,2023-02-18,GAP00645,2026-11-05,10,2026-11-15,2026-12-10,35,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0709,K07,Potential screening match,High,High,2023-02-18,GAP00646,2026-11-13,10,2026-11-23,,35,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0709,K09,Periodic KYC updation,Medium,High,2023-02-18,GAP00647,2026-12-13,30,2027-01-12,,5,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0709,K10,Risk categorisation review,Medium,High,2023-02-18,GAP00648,2026-11-13,30,2026-12-13,,35,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0710,K09,Periodic KYC updation,Medium,Low,2026-11-10,GAP00649,2026-08-27,30,2026-09-26,,113,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0711,K02,Address evidence,Medium,Low,2027-09-08,GAP00650,2026-11-09,30,2026-12-09,2026-12-15,36,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0711,K09,Periodic KYC updation,Medium,Low,2027-09-08,GAP00651,2026-10-23,30,2026-11-22,,56,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0714,K09,Periodic KYC updation,Medium,High,2026-01-08,GAP00652,2026-11-12,30,2026-12-12,,36,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0714,K10,Risk categorisation review,Medium,High,2026-01-08,GAP00653,2026-09-19,30,2026-10-19,,90,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0716,K09,Periodic KYC updation,Medium,Medium,2024-06-07,GAP00654,2026-11-17,30,2026-12-17,2026-12-01,14,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0717,K09,Periodic KYC updation,Medium,Low,2027-04-24,GAP00655,2026-09-05,30,2026-10-05,,104,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0718,K10,Risk categorisation review,Medium,Low,2031-07-22,GAP00656,2026-10-12,30,2026-11-11,2026-10-27,15,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0719,K05,Document completeness,Medium,Low,2027-03-06,GAP00657,2026-09-11,30,2026-10-11,2026-10-13,32,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0719,K06,BO identification and verification,High,Low,2027-03-06,GAP00658,2026-08-26,10,2026-09-05,,114,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0719,K10,Risk categorisation review,Medium,Low,2027-03-06,GAP00659,2026-11-24,30,2026-12-24,,24,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0720,K09,Periodic KYC updation,Medium,Low,2026-12-31,GAP00660,2026-12-16,30,2027-01-15,,2,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0721,K02,Address evidence,Medium,Low,2027-01-07,GAP00661,2026-10-04,30,2026-11-03,2026-10-13,9,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0721,K09,Periodic KYC updation,Medium,Low,2027-01-07,GAP00662,2026-10-10,30,2026-11-09,,69,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0721,K10,Risk categorisation review,Medium,Low,2027-01-07,GAP00663,2026-08-22,30,2026-09-21,2026-09-09,18,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0722,K05,Document completeness,Medium,Low,2034-12-11,GAP00664,2026-10-06,30,2026-11-05,,73,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0722,K10,Risk categorisation review,Medium,Low,2034-12-11,GAP00665,2026-09-20,30,2026-10-20,2026-10-26,36,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0723,K05,Document completeness,Medium,Low,2034-08-16,GAP00666,2026-12-17,30,2027-01-16,,1,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0724,K10,Risk categorisation review,Medium,Medium,2032-05-14,GAP00667,2026-09-19,30,2026-10-19,,90,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0728,K09,Periodic KYC updation,Medium,High,2020-08-15,GAP00668,2026-10-24,30,2026-11-23,,55,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0730,K10,Risk categorisation review,Medium,Low,2032-08-22,GAP00669,2026-10-08,30,2026-11-07,,71,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0731,K01,Identity evidence,High,Medium,2024-03-22,GAP00670,2026-10-10,10,2026-10-20,,69,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0731,K09,Periodic KYC updation,Medium,Medium,2024-03-22,GAP00671,2026-12-15,30,2027-01-14,,3,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0731,K10,Risk categorisation review,Medium,Medium,2024-03-22,GAP00672,2026-09-10,30,2026-10-10,,99,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0733,K04,Duplicate identity reference,High,High,2018-02-18,GAP00673,2026-09-18,10,2026-09-28,2026-10-18,30,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0733,K09,Periodic KYC updation,Medium,High,2018-02-18,GAP00674,2026-11-25,30,2026-12-25,,23,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0733,K10,Risk categorisation review,Medium,High,2018-02-18,GAP00675,2026-10-20,30,2026-11-19,2026-10-27,7,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0734,K09,Periodic KYC updation,Medium,Low,2026-01-28,GAP00676,2026-09-16,30,2026-10-16,,93,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0738,K09,Periodic KYC updation,Medium,High,2026-10-05,GAP00677,2026-11-02,30,2026-12-02,2026-11-26,24,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0738,K10,Risk categorisation review,Medium,High,2026-10-05,GAP00678,2026-11-21,30,2026-12-21,,27,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0739,K10,Risk categorisation review,Medium,Low,2036-07-13,GAP00679,2026-10-05,30,2026-11-04,,74,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0741,K05,Document completeness,Medium,High,2028-10-17,GAP00680,2026-12-08,30,2027-01-07,,10,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0741,K07,Potential screening match,High,High,2028-10-17,GAP00681,2026-09-13,10,2026-09-23,,96,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0742,K01,Identity evidence,High,Low,2031-07-02,GAP00682,2026-10-08,10,2026-10-18,,71,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0743,K09,Periodic KYC updation,Medium,Low,2027-04-23,GAP00683,2026-12-01,30,2026-12-31,,17,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0745,K05,Document completeness,Medium,Low,2036-12-14,GAP00684,2026-10-03,30,2026-11-02,2026-10-08,5,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0748,K09,Periodic KYC updation,Medium,Low,2027-01-23,GAP00685,2026-11-24,30,2026-12-24,2026-12-16,22,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0750,K05,Document completeness,Medium,Low,2028-11-25,GAP00686,2026-09-27,30,2026-10-27,,82,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0750,K06,BO identification and verification,High,Low,2028-11-25,GAP00687,2026-12-18,10,2026-12-28,,0,Open,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0751,K01,Identity evidence,High,Low,2031-09-19,GAP00688,2026-10-27,10,2026-11-06,,52,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0753,K03,Purpose of relationship,Medium,Low,2037-01-23,GAP00689,2026-11-23,30,2026-12-23,2026-12-14,21,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0755,K01,Identity evidence,High,High,2026-08-18,GAP00690,2026-09-12,10,2026-09-22,,97,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0755,K08,PEP enhanced review,High,High,2026-08-18,GAP00691,2026-09-23,10,2026-10-03,,86,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0755,K09,Periodic KYC updation,Medium,High,2026-08-18,GAP00692,2026-11-03,30,2026-12-03,,45,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0755,K10,Risk categorisation review,Medium,High,2026-08-18,GAP00693,2026-10-13,30,2026-11-12,,66,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0756,K10,Risk categorisation review,Medium,Low,2028-01-22,GAP00694,2026-12-12,30,2027-01-11,2026-12-17,5,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0757,K10,Risk categorisation review,Medium,Low,2033-06-21,GAP00695,2026-11-23,30,2026-12-23,,25,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0766,K01,Identity evidence,High,Low,2026-10-25,GAP00696,2026-12-03,10,2026-12-13,,15,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0766,K09,Periodic KYC updation,Medium,Low,2026-10-25,GAP00697,2026-10-31,30,2026-11-30,,48,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0767,K10,Risk categorisation review,Medium,Low,2035-10-13,GAP00698,2026-11-23,30,2026-12-23,,25,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0768,K03,Purpose of relationship,Medium,High,2018-08-31,GAP00699,2026-10-04,30,2026-11-03,,75,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0768,K08,PEP enhanced review,High,High,2018-08-31,GAP00700,2026-09-09,10,2026-09-19,,100,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0768,K09,Periodic KYC updation,Medium,High,2018-08-31,GAP00701,2026-09-30,30,2026-10-30,,79,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0768,K10,Risk categorisation review,Medium,High,2018-08-31,GAP00702,2026-09-13,30,2026-10-13,,96,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0771,K10,Risk categorisation review,Medium,Medium,2029-11-29,GAP00703,2026-11-29,30,2026-12-29,,19,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0774,K10,Risk categorisation review,Medium,Low,2029-11-13,GAP00704,2026-11-15,30,2026-12-15,,33,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0775,K10,Risk categorisation review,Medium,Low,2031-07-25,GAP00705,2026-11-25,30,2026-12-25,,23,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0779,K10,Risk categorisation review,Medium,Low,2031-01-28,GAP00706,2026-12-10,30,2027-01-09,,8,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0781,K09,Periodic KYC updation,Medium,Low,2026-10-23,GAP00707,2026-12-04,30,2027-01-03,,14,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0782,K10,Risk categorisation review,Medium,Medium,2033-03-09,GAP00708,2026-10-27,30,2026-11-26,,52,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0784,K02,Address evidence,Medium,Medium,2030-11-05,GAP00709,2026-11-18,30,2026-12-18,2026-12-11,23,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0784,K10,Risk categorisation review,Medium,Medium,2030-11-05,GAP00710,2026-08-20,30,2026-09-19,,120,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0785,K05,Document completeness,Medium,Medium,2034-12-07,GAP00711,2026-10-14,30,2026-11-13,,65,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0785,K10,Risk categorisation review,Medium,Medium,2034-12-07,GAP00712,2026-09-05,30,2026-10-05,,104,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0787,K01,Identity evidence,High,Low,2034-05-19,GAP00713,2026-08-23,10,2026-09-02,2026-09-29,37,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0788,K09,Periodic KYC updation,Medium,Low,2026-11-04,GAP00714,2026-11-27,30,2026-12-27,2026-12-14,17,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0788,K10,Risk categorisation review,Medium,Low,2026-11-04,GAP00715,2026-10-07,30,2026-11-06,2026-11-13,37,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0791,K05,Document completeness,Medium,Low,2034-01-05,GAP00716,2026-12-14,30,2027-01-13,,4,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0791,K10,Risk categorisation review,Medium,Low,2034-01-05,GAP00717,2026-09-26,30,2026-10-26,,83,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0794,K10,Risk categorisation review,Medium,Low,2031-05-01,GAP00718,2026-11-12,30,2026-12-12,,36,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0795,K06,BO identification and verification,High,Low,2030-10-27,GAP00719,2026-11-21,10,2026-12-01,,27,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0795,K10,Risk categorisation review,Medium,Low,2030-10-27,GAP00720,2026-08-25,30,2026-09-24,,115,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0798,K10,Risk categorisation review,Medium,Low,2029-08-23,GAP00721,2026-09-11,30,2026-10-11,,98,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0800,K09,Periodic KYC updation,Medium,High,2024-05-23,GAP00722,2026-10-25,30,2026-11-24,2026-11-04,10,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0801,K10,Risk categorisation review,Medium,Low,2037-08-12,GAP00723,2026-11-10,30,2026-12-10,,38,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0804,K10,Risk categorisation review,Medium,Medium,2032-10-08,GAP00724,2026-09-18,30,2026-10-18,,91,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0806,K06,BO identification and verification,High,Low,2026-07-09,GAP00725,2026-11-21,10,2026-12-01,,27,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0806,K09,Periodic KYC updation,Medium,Low,2026-07-09,GAP00726,2026-09-13,30,2026-10-13,,96,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0809,K05,Document completeness,Medium,Low,2026-12-21,GAP00727,2026-12-09,30,2027-01-08,,9,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0811,K09,Periodic KYC updation,Medium,Low,2026-09-27,GAP00728,2026-09-30,30,2026-10-30,2026-10-18,18,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0811,K10,Risk categorisation review,Medium,Low,2026-09-27,GAP00729,2026-09-18,30,2026-10-18,,91,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0812,K10,Risk categorisation review,Medium,Low,2030-10-16,GAP00730,2026-11-06,30,2026-12-06,2026-12-18,42,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0813,K05,Document completeness,Medium,Low,2032-04-10,GAP00731,2026-10-13,30,2026-11-12,,66,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0813,K10,Risk categorisation review,Medium,Low,2032-04-10,GAP00732,2026-10-04,30,2026-11-03,,75,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0814,K09,Periodic KYC updation,Medium,Low,2026-09-16,GAP00733,2026-12-15,30,2027-01-14,,3,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0815,K06,BO identification and verification,High,Low,2035-04-08,GAP00734,2026-11-20,10,2026-11-30,,28,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0815,K10,Risk categorisation review,Medium,Low,2035-04-08,GAP00735,2026-11-17,30,2026-12-17,2026-12-05,18,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0818,K02,Address evidence,Medium,Low,2035-03-22,GAP00736,2026-11-01,30,2026-12-01,,47,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0818,K10,Risk categorisation review,Medium,Low,2035-03-22,GAP00737,2026-11-24,30,2026-12-24,,24,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0819,K10,Risk categorisation review,Medium,Low,2030-01-24,GAP00738,2026-09-28,30,2026-10-28,2026-10-02,4,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0821,K01,Identity evidence,High,Medium,2026-11-19,GAP00739,2026-11-10,10,2026-11-20,,38,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0821,K03,Purpose of relationship,Medium,Medium,2026-11-19,GAP00740,2026-10-18,30,2026-11-17,,61,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0821,K09,Periodic KYC updation,Medium,Medium,2026-11-19,GAP00741,2026-09-07,30,2026-10-07,,102,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0821,K10,Risk categorisation review,Medium,Medium,2026-11-19,GAP00742,2026-08-31,30,2026-09-30,,109,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0822,K05,Document completeness,Medium,Low,2032-06-19,GAP00743,2026-12-07,30,2027-01-06,,11,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0823,K10,Risk categorisation review,Medium,Low,2031-12-20,GAP00744,2026-10-16,30,2026-11-15,2026-10-28,12,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0824,K04,Duplicate identity reference,High,Low,2025-09-18,GAP00745,2026-08-25,10,2026-09-04,2026-09-04,10,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0824,K05,Document completeness,Medium,Low,2025-09-18,GAP00746,2026-11-10,30,2026-12-10,,38,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0824,K09,Periodic KYC updation,Medium,Low,2025-09-18,GAP00747,2026-11-18,30,2026-12-18,2026-12-15,27,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0824,K10,Risk categorisation review,Medium,Low,2025-09-18,GAP00748,2026-10-22,30,2026-11-21,,57,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0825,K10,Risk categorisation review,Medium,Low,2035-03-21,GAP00749,2026-12-08,30,2027-01-07,,10,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0827,K10,Risk categorisation review,Medium,Low,2033-04-28,GAP00750,2026-10-23,30,2026-11-22,,56,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0828,K10,Risk categorisation review,Medium,Low,2031-06-02,GAP00751,2026-11-24,30,2026-12-24,,24,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0831,K09,Periodic KYC updation,Medium,Low,2027-05-20,GAP00752,2026-11-21,30,2026-12-21,2026-11-26,5,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0832,K09,Periodic KYC updation,Medium,Medium,2023-08-23,GAP00753,2026-12-17,30,2027-01-16,,1,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0834,K10,Risk categorisation review,Medium,Low,2027-09-06,GAP00754,2026-11-23,30,2026-12-23,,25,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0835,K10,Risk categorisation review,Medium,Low,2030-04-24,GAP00755,2026-09-17,30,2026-10-17,,92,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0836,K03,Purpose of relationship,Medium,Low,2035-03-04,GAP00756,2026-11-03,30,2026-12-03,,45,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0837,K10,Risk categorisation review,Medium,Low,2028-03-15,GAP00757,2026-12-15,30,2027-01-14,,3,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0839,K10,Risk categorisation review,Medium,Low,2029-02-25,GAP00758,2026-10-04,30,2026-11-03,,75,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0841,K06,BO identification and verification,High,Medium,2030-09-04,GAP00759,2026-12-03,10,2026-12-13,2026-12-09,6,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0842,K10,Risk categorisation review,Medium,Low,2030-09-21,GAP00760,2026-12-07,30,2027-01-06,,11,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0843,K10,Risk categorisation review,Medium,Low,2030-08-27,GAP00761,2026-10-29,30,2026-11-28,2026-11-03,5,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0844,K09,Periodic KYC updation,Medium,Low,2027-08-18,GAP00762,2026-09-25,30,2026-10-25,,84,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0845,K10,Risk categorisation review,Medium,Low,2028-09-22,GAP00763,2026-09-18,30,2026-10-18,,91,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0847,K06,BO identification and verification,High,Low,2033-03-19,GAP00764,2026-10-23,10,2026-11-02,2026-11-11,19,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0847,K10,Risk categorisation review,Medium,Low,2033-03-19,GAP00765,2026-12-17,30,2027-01-16,,1,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0851,K10,Risk categorisation review,Medium,Low,2029-03-31,GAP00766,2026-09-02,30,2026-10-02,,107,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0853,K05,Document completeness,Medium,Low,2032-11-09,GAP00767,2026-12-10,30,2027-01-09,,8,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0854,K05,Document completeness,Medium,Low,2030-02-28,GAP00768,2026-08-23,30,2026-09-22,,117,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0854,K06,BO identification and verification,High,Low,2030-02-28,GAP00769,2026-11-11,10,2026-11-21,,37,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0854,K10,Risk categorisation review,Medium,Low,2030-02-28,GAP00770,2026-10-22,30,2026-11-21,,57,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0857,K01,Identity evidence,High,Low,2033-11-09,GAP00771,2026-09-15,10,2026-09-25,2026-10-03,18,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0857,K06,BO identification and verification,High,Low,2033-11-09,GAP00772,2026-09-30,10,2026-10-10,,79,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0859,K05,Document completeness,Medium,Low,2027-06-04,GAP00773,2026-10-27,30,2026-11-26,,52,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0859,K09,Periodic KYC updation,Medium,Low,2027-06-04,GAP00774,2026-10-15,30,2026-11-14,,64,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0859,K10,Risk categorisation review,Medium,Low,2027-06-04,GAP00775,2026-10-21,30,2026-11-20,2026-11-28,38,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0860,K05,Document completeness,Medium,High,2027-02-06,GAP00776,2026-09-21,30,2026-10-21,2026-09-26,5,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0860,K07,Potential screening match,High,High,2027-02-06,GAP00777,2026-11-14,10,2026-11-24,,34,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0861,K05,Document completeness,Medium,Medium,2028-03-09,GAP00778,2026-11-01,30,2026-12-01,2026-11-29,28,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0863,K09,Periodic KYC updation,Medium,High,2024-08-11,GAP00779,2026-11-04,30,2026-12-04,,44,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0866,K10,Risk categorisation review,Medium,Low,2034-01-16,GAP00780,2026-12-04,30,2027-01-03,,14,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0867,K10,Risk categorisation review,Medium,Low,2031-07-30,GAP00781,2026-11-03,30,2026-12-03,2026-12-12,39,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0868,K04,Duplicate identity reference,High,High,2018-12-26,GAP00782,2026-08-25,10,2026-09-04,,115,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0868,K09,Periodic KYC updation,Medium,High,2018-12-26,GAP00783,2026-09-07,30,2026-10-07,,102,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0869,K10,Risk categorisation review,Medium,Low,2033-04-26,GAP00784,2026-09-17,30,2026-10-17,,92,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0871,K10,Risk categorisation review,Medium,Low,2032-01-09,GAP00785,2026-11-17,30,2026-12-17,,31,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0873,K05,Document completeness,Medium,Low,2031-06-09,GAP00786,2026-11-24,30,2026-12-24,,24,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0873,K10,Risk categorisation review,Medium,Low,2031-06-09,GAP00787,2026-12-06,30,2027-01-05,,12,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0874,K05,Document completeness,Medium,Low,2028-10-26,GAP00788,2026-10-23,30,2026-11-22,2026-11-23,31,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0874,K10,Risk categorisation review,Medium,Low,2028-10-26,GAP00789,2026-09-16,30,2026-10-16,,93,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0875,K10,Risk categorisation review,Medium,Low,2033-08-22,GAP00790,2026-09-21,30,2026-10-21,,88,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0876,K10,Risk categorisation review,Medium,Low,2031-12-26,GAP00791,2026-08-27,30,2026-09-26,,113,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0877,K09,Periodic KYC updation,Medium,Low,2027-04-11,GAP00792,2026-11-09,30,2026-12-09,,39,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0878,K05,Document completeness,Medium,Medium,2026-05-03,GAP00793,2026-11-09,30,2026-12-09,,39,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0878,K09,Periodic KYC updation,Medium,Medium,2026-05-03,GAP00794,2026-08-27,30,2026-09-26,2026-09-09,13,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0878,K10,Risk categorisation review,Medium,Medium,2026-05-03,GAP00795,2026-11-13,30,2026-12-13,2026-12-02,19,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0879,K10,Risk categorisation review,Medium,Low,2035-04-02,GAP00796,2026-08-28,30,2026-09-27,2026-09-22,25,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0880,K02,Address evidence,Medium,Low,2034-10-12,GAP00797,2026-08-23,30,2026-09-22,,117,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0881,K04,Duplicate identity reference,High,Low,2030-01-26,GAP00798,2026-09-20,10,2026-09-30,2026-10-08,18,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0882,K09,Periodic KYC updation,Medium,Low,2025-09-03,GAP00799,2026-12-11,30,2027-01-10,,7,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0883,K10,Risk categorisation review,Medium,Low,2037-03-05,GAP00800,2026-10-27,30,2026-11-26,2026-11-25,29,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0885,K04,Duplicate identity reference,High,Low,2033-06-07,GAP00801,2026-09-24,10,2026-10-04,2026-10-30,36,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0885,K06,BO identification and verification,High,Low,2033-06-07,GAP00802,2026-11-18,10,2026-11-28,,30,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0885,K10,Risk categorisation review,Medium,Low,2033-06-07,GAP00803,2026-12-08,30,2027-01-07,,10,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0886,K09,Periodic KYC updation,Medium,Low,2026-05-30,GAP00804,2026-11-09,30,2026-12-09,,39,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0886,K10,Risk categorisation review,Medium,Low,2026-05-30,GAP00805,2026-12-02,30,2027-01-01,,16,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0888,K10,Risk categorisation review,Medium,Medium,2028-06-03,GAP00806,2026-11-23,30,2026-12-23,,25,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0889,K05,Document completeness,Medium,Low,2035-10-23,GAP00807,2026-12-15,30,2027-01-14,,3,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0889,K10,Risk categorisation review,Medium,Low,2035-10-23,GAP00808,2026-10-15,30,2026-11-14,2026-11-16,32,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0891,K09,Periodic KYC updation,Medium,Low,2027-05-11,GAP00809,2026-10-08,30,2026-11-07,,71,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0891,K10,Risk categorisation review,Medium,Low,2027-05-11,GAP00810,2026-09-19,30,2026-10-19,,90,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0892,K01,Identity evidence,High,Low,2032-03-03,GAP00811,2026-11-03,10,2026-11-13,,45,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0892,K02,Address evidence,Medium,Low,2032-03-03,GAP00812,2026-11-29,30,2026-12-29,,19,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0892,K10,Risk categorisation review,Medium,Low,2032-03-03,GAP00813,2026-11-23,30,2026-12-23,,25,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0893,K10,Risk categorisation review,Medium,Low,2037-01-16,GAP00814,2026-09-14,30,2026-10-14,2026-09-28,14,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0894,K10,Risk categorisation review,Medium,Low,2036-03-22,GAP00815,2026-09-12,30,2026-10-12,,97,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0895,K01,Identity evidence,High,Medium,2028-07-04,GAP00816,2026-10-07,10,2026-10-17,,72,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0895,K05,Document completeness,Medium,Medium,2028-07-04,GAP00817,2026-09-23,30,2026-10-23,,86,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0896,K04,Duplicate identity reference,High,High,2021-08-16,GAP00818,2026-10-03,10,2026-10-13,,76,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0896,K09,Periodic KYC updation,Medium,High,2021-08-16,GAP00819,2026-09-05,30,2026-10-05,,104,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0896,K10,Risk categorisation review,Medium,High,2021-08-16,GAP00820,2026-09-12,30,2026-10-12,,97,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0897,K09,Periodic KYC updation,Medium,Low,2027-05-24,GAP00821,2026-09-04,30,2026-10-04,,105,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0898,K10,Risk categorisation review,Medium,Low,2032-06-15,GAP00822,2026-09-01,30,2026-10-01,2026-09-13,12,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0899,K03,Purpose of relationship,Medium,Low,2028-05-08,GAP00823,2026-11-28,30,2026-12-28,,20,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0901,K02,Address evidence,Medium,Medium,2032-03-15,GAP00824,2026-11-29,30,2026-12-29,2026-12-03,4,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0901,K05,Document completeness,Medium,Medium,2032-03-15,GAP00825,2026-11-30,30,2026-12-30,,18,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0901,K06,BO identification and verification,High,Medium,2032-03-15,GAP00826,2026-11-15,10,2026-11-25,,33,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0901,K10,Risk categorisation review,Medium,Medium,2032-03-15,GAP00827,2026-12-14,30,2027-01-13,,4,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0902,K10,Risk categorisation review,Medium,Low,2032-08-04,GAP00828,2026-11-25,30,2026-12-25,2026-12-15,20,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0903,K06,BO identification and verification,High,Medium,2024-03-07,GAP00829,2026-10-18,10,2026-10-28,2026-11-21,34,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0903,K09,Periodic KYC updation,Medium,Medium,2024-03-07,GAP00830,2026-11-30,30,2026-12-30,,18,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0904,K09,Periodic KYC updation,Medium,Low,2027-07-29,GAP00831,2026-08-24,30,2026-09-23,,116,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0904,K10,Risk categorisation review,Medium,Low,2027-07-29,GAP00832,2026-09-14,30,2026-10-14,2026-10-21,37,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0907,K09,Periodic KYC updation,Medium,Low,2025-11-30,GAP00833,2026-08-26,30,2026-09-25,,114,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0907,K10,Risk categorisation review,Medium,Low,2025-11-30,GAP00834,2026-12-07,30,2027-01-06,2026-12-12,5,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0908,K10,Risk categorisation review,Medium,Low,2027-08-25,GAP00835,2026-08-30,30,2026-09-29,,110,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0909,K09,Periodic KYC updation,Medium,Medium,2023-12-19,GAP00836,2026-10-20,30,2026-11-19,2026-11-12,23,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0912,K05,Document completeness,Medium,Low,2030-12-28,GAP00837,2026-08-20,30,2026-09-19,2026-09-13,24,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0913,K10,Risk categorisation review,Medium,Medium,2028-03-23,GAP00838,2026-12-12,30,2027-01-11,,6,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0915,K09,Periodic KYC updation,Medium,High,2025-10-08,GAP00839,2026-11-17,30,2026-12-17,,31,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0916,K10,Risk categorisation review,Medium,Medium,2028-07-28,GAP00840,2026-10-08,30,2026-11-07,2026-10-12,4,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0918,K09,Periodic KYC updation,Medium,Medium,2025-04-27,GAP00841,2026-10-03,30,2026-11-02,,76,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0919,K03,Purpose of relationship,Medium,Low,2035-03-24,GAP00842,2026-10-25,30,2026-11-24,,54,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0920,K03,Purpose of relationship,Medium,High,2020-07-10,GAP00843,2026-09-11,30,2026-10-11,,98,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0920,K09,Periodic KYC updation,Medium,High,2020-07-10,GAP00844,2026-12-12,30,2027-01-11,,6,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0921,K10,Risk categorisation review,Medium,Low,2028-12-19,GAP00845,2026-10-23,30,2026-11-22,,56,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0922,K05,Document completeness,Medium,Low,2031-07-25,GAP00846,2026-08-20,30,2026-09-19,,120,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0923,K01,Identity evidence,High,Medium,2028-06-23,GAP00847,2026-09-02,10,2026-09-12,,107,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0923,K03,Purpose of relationship,Medium,Medium,2028-06-23,GAP00848,2026-09-20,30,2026-10-20,,89,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0923,K04,Duplicate identity reference,High,Medium,2028-06-23,GAP00849,2026-09-20,10,2026-09-30,,89,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0925,K10,Risk categorisation review,Medium,Low,2035-03-18,GAP00850,2026-10-08,30,2026-11-07,2026-10-11,3,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0927,K09,Periodic KYC updation,Medium,Medium,2024-07-07,GAP00851,2026-10-31,30,2026-11-30,,48,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0927,K10,Risk categorisation review,Medium,Medium,2024-07-07,GAP00852,2026-09-21,30,2026-10-21,2026-09-29,8,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0929,K10,Risk categorisation review,Medium,Low,2032-08-29,GAP00853,2026-09-06,30,2026-10-06,,103,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0930,K01,Identity evidence,High,Medium,2023-07-09,GAP00854,2026-12-13,10,2026-12-23,,5,Open,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0930,K09,Periodic KYC updation,Medium,Medium,2023-07-09,GAP00855,2026-09-03,30,2026-10-03,,106,Overdue,90+,TRUE,TRUE,Senior reviewer,Pending
+CUST0931,K05,Document completeness,Medium,High,2017-09-09,GAP00856,2026-11-30,30,2026-12-30,,18,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0931,K09,Periodic KYC updation,Medium,High,2017-09-09,GAP00857,2026-11-04,30,2026-12-04,,44,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0932,K10,Risk categorisation review,Medium,Medium,2033-07-27,GAP00858,2026-11-23,30,2026-12-23,,25,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0933,K10,Risk categorisation review,Medium,Low,2032-02-02,GAP00859,2026-09-11,30,2026-10-11,2026-09-28,17,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0935,K05,Document completeness,Medium,Low,2034-04-13,GAP00860,2026-11-25,30,2026-12-25,,23,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0935,K06,BO identification and verification,High,Low,2034-04-13,GAP00861,2026-12-01,10,2026-12-11,,17,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0936,K09,Periodic KYC updation,Medium,Low,2027-07-13,GAP00862,2026-10-26,30,2026-11-25,,53,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0936,K10,Risk categorisation review,Medium,Low,2027-07-13,GAP00863,2026-12-03,30,2027-01-02,,15,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0937,K04,Duplicate identity reference,High,Low,2028-01-11,GAP00864,2026-09-25,10,2026-10-05,2026-10-16,21,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0937,K05,Document completeness,Medium,Low,2028-01-11,GAP00865,2026-12-17,30,2027-01-16,,1,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0937,K10,Risk categorisation review,Medium,Low,2028-01-11,GAP00866,2026-12-09,30,2027-01-08,,9,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0938,K05,Document completeness,Medium,Low,2033-06-30,GAP00867,2026-10-15,30,2026-11-14,,64,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0938,K10,Risk categorisation review,Medium,Low,2033-06-30,GAP00868,2026-08-29,30,2026-09-28,2026-09-20,22,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0939,K05,Document completeness,Medium,Low,2031-08-30,GAP00869,2026-08-28,30,2026-09-27,2026-09-21,24,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0940,K10,Risk categorisation review,Medium,Low,2037-06-30,GAP00870,2026-09-28,30,2026-10-28,,81,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0941,K10,Risk categorisation review,Medium,Low,2028-10-09,GAP00871,2026-11-23,30,2026-12-23,,25,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0945,K05,Document completeness,Medium,Low,2035-12-04,GAP00872,2026-12-14,30,2027-01-13,,4,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0945,K10,Risk categorisation review,Medium,Low,2035-12-04,GAP00873,2026-12-09,30,2027-01-08,,9,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0947,K09,Periodic KYC updation,Medium,High,2024-01-20,GAP00874,2026-12-05,30,2027-01-04,,13,Open,0-30,FALSE,TRUE,KYC analyst,Pending
+CUST0948,K03,Purpose of relationship,Medium,Low,2036-09-04,GAP00875,2026-12-01,30,2026-12-31,,17,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0949,K10,Risk categorisation review,Medium,Low,2037-12-13,GAP00876,2026-10-23,30,2026-11-22,2026-11-24,32,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0952,K03,Purpose of relationship,Medium,Low,2032-02-16,GAP00877,2026-09-09,30,2026-10-09,,100,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0953,K05,Document completeness,Medium,Medium,2025-12-06,GAP00878,2026-09-17,30,2026-10-17,2026-10-22,35,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0953,K09,Periodic KYC updation,Medium,Medium,2025-12-06,GAP00879,2026-10-23,30,2026-11-22,2026-10-24,1,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0953,K10,Risk categorisation review,Medium,Medium,2025-12-06,GAP00880,2026-12-01,30,2026-12-31,,17,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0955,K05,Document completeness,Medium,Low,2035-10-26,GAP00881,2026-10-22,30,2026-11-21,,57,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0957,K10,Risk categorisation review,Medium,Low,2030-09-13,GAP00882,2026-10-08,30,2026-11-07,,71,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0958,K04,Duplicate identity reference,High,Low,2036-07-18,GAP00883,2026-11-29,10,2026-12-09,,19,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0959,K09,Periodic KYC updation,Medium,High,2025-10-22,GAP00884,2026-09-28,30,2026-10-28,2026-09-30,2,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0960,K10,Risk categorisation review,Medium,Low,2037-03-11,GAP00885,2026-10-28,30,2026-11-27,,51,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0961,K01,Identity evidence,High,Low,2029-09-13,GAP00886,2026-10-11,10,2026-10-21,,68,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0961,K04,Duplicate identity reference,High,Low,2029-09-13,GAP00887,2026-11-12,10,2026-11-22,,36,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0961,K10,Risk categorisation review,Medium,Low,2029-09-13,GAP00888,2026-10-10,30,2026-11-09,2026-10-18,8,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0962,K10,Risk categorisation review,Medium,Low,2035-06-20,GAP00889,2026-11-26,30,2026-12-26,2026-12-06,10,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0963,K07,Potential screening match,High,High,2020-10-10,GAP00890,2026-12-02,10,2026-12-12,,16,Overdue,0-30,TRUE,FALSE,Senior reviewer,Pending
+CUST0963,K09,Periodic KYC updation,Medium,High,2020-10-10,GAP00891,2026-11-07,30,2026-12-07,2026-12-07,30,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0964,K09,Periodic KYC updation,Medium,Low,2027-09-06,GAP00892,2026-09-01,30,2026-10-01,,108,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0964,K10,Risk categorisation review,Medium,Low,2027-09-06,GAP00893,2026-10-14,30,2026-11-13,,65,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0965,K06,BO identification and verification,High,High,2018-01-06,GAP00894,2026-09-03,10,2026-09-13,,106,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0965,K07,Potential screening match,High,High,2018-01-06,GAP00895,2026-11-16,10,2026-11-26,,32,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0965,K09,Periodic KYC updation,Medium,High,2018-01-06,GAP00896,2026-10-29,30,2026-11-28,2026-12-12,44,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0967,K10,Risk categorisation review,Medium,Low,2034-12-11,GAP00897,2026-10-13,30,2026-11-12,2026-11-02,20,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0968,K09,Periodic KYC updation,Medium,Low,2026-08-27,GAP00898,2026-09-21,30,2026-10-21,,88,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0969,K05,Document completeness,Medium,Low,2029-06-16,GAP00899,2026-11-06,30,2026-12-06,2026-11-17,11,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0970,K10,Risk categorisation review,Medium,Low,2028-01-19,GAP00900,2026-10-14,30,2026-11-13,,65,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0971,K05,Document completeness,Medium,High,2028-07-29,GAP00901,2026-10-03,30,2026-11-02,,76,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0971,K10,Risk categorisation review,Medium,High,2028-07-29,GAP00902,2026-08-29,30,2026-09-28,,111,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0972,K05,Document completeness,Medium,Low,2027-12-10,GAP00903,2026-08-31,30,2026-09-30,,109,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0972,K09,Periodic KYC updation,Medium,Low,2027-12-10,GAP00904,2026-09-09,30,2026-10-09,,100,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0973,K06,BO identification and verification,High,Low,2027-05-19,GAP00905,2026-09-16,10,2026-09-26,,93,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0973,K10,Risk categorisation review,Medium,Low,2027-05-19,GAP00906,2026-12-16,30,2027-01-15,,2,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0974,K10,Risk categorisation review,Medium,Low,2030-07-28,GAP00907,2026-09-07,30,2026-10-07,2026-10-06,29,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0975,K05,Document completeness,Medium,Low,2034-01-28,GAP00908,2026-10-29,30,2026-11-28,,50,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0975,K10,Risk categorisation review,Medium,Low,2034-01-28,GAP00909,2026-08-28,30,2026-09-27,,112,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0977,K02,Address evidence,Medium,Medium,2033-12-10,GAP00910,2026-09-24,30,2026-10-24,,85,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0978,K03,Purpose of relationship,Medium,Medium,2023-09-03,GAP00911,2026-09-03,30,2026-10-03,,106,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0978,K09,Periodic KYC updation,Medium,Medium,2023-09-03,GAP00912,2026-10-11,30,2026-11-10,,68,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0979,K10,Risk categorisation review,Medium,Low,2031-02-02,GAP00913,2026-10-29,30,2026-11-28,,50,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0980,K10,Risk categorisation review,Medium,Low,2033-06-08,GAP00914,2026-08-20,30,2026-09-19,2026-08-31,11,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0981,K05,Document completeness,Medium,High,2028-04-19,GAP00915,2026-10-25,30,2026-11-24,,54,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0981,K10,Risk categorisation review,Medium,High,2028-04-19,GAP00916,2026-12-05,30,2027-01-04,,13,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0983,K05,Document completeness,Medium,Low,2034-05-19,GAP00917,2026-12-04,30,2027-01-03,,14,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0984,K10,Risk categorisation review,Medium,Low,2033-10-28,GAP00918,2026-09-28,30,2026-10-28,2026-10-30,32,Closed,31-60,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0985,K05,Document completeness,Medium,Low,2034-07-18,GAP00919,2026-09-27,30,2026-10-27,,82,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0986,K03,Purpose of relationship,Medium,Low,2033-04-20,GAP00920,2026-10-04,30,2026-11-03,2026-10-30,26,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0986,K04,Duplicate identity reference,High,Low,2033-04-20,GAP00921,2026-09-13,10,2026-09-23,,96,Overdue,90+,TRUE,FALSE,Senior reviewer,Pending
+CUST0986,K05,Document completeness,Medium,Low,2033-04-20,GAP00922,2026-12-04,30,2027-01-03,,14,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0987,K02,Address evidence,Medium,High,2026-08-21,GAP00923,2026-10-16,30,2026-11-15,,63,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0987,K09,Periodic KYC updation,Medium,High,2026-08-21,GAP00924,2026-09-24,30,2026-10-24,,85,Overdue,61-90,TRUE,TRUE,Senior reviewer,Pending
+CUST0987,K10,Risk categorisation review,Medium,High,2026-08-21,GAP00925,2026-11-01,30,2026-12-01,2026-11-24,23,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0988,K09,Periodic KYC updation,Medium,Medium,2023-11-20,GAP00926,2026-10-24,30,2026-11-23,,55,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0991,K10,Risk categorisation review,Medium,Low,2034-11-30,GAP00927,2026-11-22,30,2026-12-22,,26,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0994,K03,Purpose of relationship,Medium,Low,2031-02-20,GAP00928,2026-12-16,30,2027-01-15,,2,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0994,K10,Risk categorisation review,Medium,Low,2031-02-20,GAP00929,2026-09-23,30,2026-10-23,,86,Overdue,61-90,TRUE,FALSE,Senior reviewer,Pending
+CUST0996,K10,Risk categorisation review,Medium,Low,2028-09-12,GAP00930,2026-10-08,30,2026-11-07,2026-10-31,23,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST0997,K10,Risk categorisation review,Medium,Low,2035-04-13,GAP00931,2026-11-05,30,2026-12-05,,43,Overdue,31-60,TRUE,FALSE,Senior reviewer,Pending
+CUST0999,K05,Document completeness,Medium,High,2022-08-13,GAP00932,2026-12-17,30,2027-01-16,,1,Open,0-30,FALSE,FALSE,KYC analyst,Pending
+CUST0999,K09,Periodic KYC updation,Medium,High,2022-08-13,GAP00933,2026-11-11,30,2026-12-11,,37,Overdue,31-60,TRUE,TRUE,Senior reviewer,Pending
+CUST0999,K10,Risk categorisation review,Medium,High,2022-08-13,GAP00934,2026-09-24,30,2026-10-24,2026-10-21,27,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
+CUST1000,K09,Periodic KYC updation,Medium,Low,2027-06-10,GAP00935,2026-11-13,30,2026-12-13,2026-11-21,8,Closed,0-30,FALSE,FALSE,KYC analyst,Simulated evidence accepted
